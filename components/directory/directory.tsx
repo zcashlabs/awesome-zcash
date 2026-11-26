@@ -44,7 +44,7 @@ export function DirectoryFromUrl(props: DirectoryProps) {
 }
 
 const chipClass =
-  "h-8 shrink-0 rounded-full border border-input bg-background px-3 text-sm font-medium hover:bg-muted data-[state=on]:border-transparent data-[state=on]:bg-brand data-[state=on]:text-brand-foreground aria-pressed:border-transparent aria-pressed:bg-brand aria-pressed:text-brand-foreground";
+  "h-8 shrink-0 rounded-full border border-input bg-background px-3 text-sm font-medium hover:bg-muted data-[state=on]:border-transparent data-[state=on]:bg-primary data-[state=on]:text-primary-foreground aria-pressed:border-transparent aria-pressed:bg-primary aria-pressed:text-primary-foreground";
 
 export function Directory({
   tools,
@@ -160,7 +160,7 @@ export function Directory({
                 <ListFilter aria-hidden />
                 Status
                 {filters.statuses.length !== STATUSES.length && (
-                  <span className="rounded-full bg-brand px-1.5 text-xs text-brand-foreground">
+                  <span className="rounded-full bg-primary px-1.5 text-xs text-primary-foreground">
                     {filters.statuses.length}
                   </span>
                 )}

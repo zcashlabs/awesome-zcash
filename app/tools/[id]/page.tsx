@@ -51,7 +51,7 @@ function Field({ label, children }: { label: string; children: React.ReactNode }
   );
 }
 
-const linkClass = "text-brand-text underline underline-offset-4 break-all";
+const linkClass = "text-zec-text underline underline-offset-4 break-all";
 const none = <span className="text-muted-foreground">Not listed</span>;
 
 export default async function ToolPage({ params }: PageProps<"/tools/[id]">) {
@@ -99,7 +99,7 @@ export default async function ToolPage({ params }: PageProps<"/tools/[id]">) {
       <p className="mt-6 text-lg leading-relaxed">{tool.description}</p>
 
       <div className="mt-6 flex flex-wrap gap-3">
-        <Button asChild className="h-10 bg-brand px-4 text-brand-foreground hover:bg-brand/85">
+        <Button asChild className="h-10 bg-primary px-4 text-primary-foreground hover:brightness-105">
           <a href={tool.url} target="_blank" rel="noopener noreferrer">
             <ExternalLink aria-hidden />
             Website

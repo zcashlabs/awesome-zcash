@@ -35,7 +35,7 @@ export default function Home() {
 
       <section aria-labelledby="hero-heading" className="py-12 sm:py-16">
         <p className="mb-3 inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium text-muted-foreground">
-          <span aria-hidden className="size-2 rounded-full bg-brand" />
+          <span aria-hidden className="size-2 rounded-full bg-primary" />
           {tools.length} tools in {categoriesUsed} categories
         </p>
         <h1 id="hero-heading" className="text-4xl font-bold tracking-tight sm:text-5xl">
@@ -45,7 +45,7 @@ export default function Home() {
           Wallets, nodes, SDKs, explorers and dev tools for Zcash, in one directory.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <Button asChild size="lg" className="h-10 bg-brand px-4 text-brand-foreground hover:bg-brand/85">
+          <Button asChild size="lg" className="h-10 bg-primary px-4 text-primary-foreground hover:brightness-105">
             <a href="#directory">
               <ArrowDown aria-hidden />
               Browse tools
@@ -72,7 +72,7 @@ export default function Home() {
           Send the official URL, at least one source link and a factual one-line description; token or
           coin launches are not listed.
         </p>
-        <Button asChild className="mt-6 h-10 bg-brand px-4 text-brand-foreground hover:bg-brand/85">
+        <Button asChild className="mt-6 h-10 bg-primary px-4 text-primary-foreground hover:brightness-105">
           <a href={addToolUrl} target="_blank" rel="noopener noreferrer">
             <Plus aria-hidden />
             Open the submission form

@@ -12,7 +12,7 @@ export function SiteHeader({ tools }: { tools: PaletteTool[] }) {
         <Link href="/" className="flex items-center gap-2 rounded-md font-semibold tracking-tight">
           <span
             aria-hidden
-            className="grid size-7 place-items-center rounded-md bg-brand text-sm font-bold text-brand-foreground"
+            className="grid size-7 place-items-center rounded-md bg-primary text-sm font-bold text-primary-foreground"
           >
             Z
           </span>

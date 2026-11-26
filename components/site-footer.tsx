@@ -9,11 +9,11 @@ export function SiteFooter() {
         <div className="flex flex-col gap-2 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>
             Inspired by{" "}
-            <a href="https://eth.sh" className="text-brand-text underline underline-offset-4" target="_blank" rel="noopener noreferrer">
+            <a href="https://eth.sh" className="text-zec-text underline underline-offset-4" target="_blank" rel="noopener noreferrer">
               ETH.sh
             </a>
             . Source on{" "}
-            <a href={repoUrl} className="text-brand-text underline underline-offset-4" target="_blank" rel="noopener noreferrer">
+            <a href={repoUrl} className="text-zec-text underline underline-offset-4" target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
             .
