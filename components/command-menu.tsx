@@ -2,8 +2,9 @@
 
 import { useRouter, usePathname } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import { Hash, Search } from "lucide-react";
-import { Kbd } from "@/components/site-bits";
+import { Search } from "lucide-react";
+import { CATEGORY_ICON } from "@/components/category-icons";
+import { Kbd, StatusDot, ToolTile } from "@/components/site-bits";
 import {
   Command,
   CommandDialog,
@@ -45,6 +46,11 @@ function score(name: string, extra: string, terms: string[]) {
   if (n.startsWith(terms.join(" "))) return 3;
   if (terms.every((t) => n.includes(t))) return 2;
   return 1;
+}
+
+function JumpIcon({ slug }: { slug: Category }) {
+  const Icon = CATEGORY_ICON[slug];
+  return <Icon className="text-muted-foreground" aria-hidden />;
 }
 
 function prefersReducedMotion() {
@@ -139,6 +145,7 @@ export function CommandMenu({ tools }: { tools: PaletteTool[] }) {
       >
         <Command shouldFilter={false}>
           <CommandInput
+            className="h-10 focus-visible:outline-offset-[-2px]!"
             value={search}
             onValueChange={setSearch}
             placeholder="Search tools and categories"
@@ -149,20 +156,14 @@ export function CommandMenu({ tools }: { tools: PaletteTool[] }) {
             {groups.map((g) => (
               <CommandGroup key={g.slug} heading={g.label}>
                 {g.items.map((t) => (
-                  <CommandItem key={t.id} value={t.id} onSelect={() => openTool(t.id)}>
-                    <div className="flex min-w-0 flex-col">
-                      <span className="flex items-center gap-2 font-medium">
-                        {t.name}
-                        {t.status !== "active" && (
-                          <span className="text-xs font-normal text-muted-foreground group-data-selected/command-item:text-foreground">
-                            ({STATUS_LABELS[t.status]})
-                          </span>
-                        )}
-                      </span>
-                      <span className="truncate text-xs text-muted-foreground group-data-selected/command-item:text-foreground">
-                        {t.description}
-                      </span>
-                    </div>
+                  <CommandItem key={t.id} value={t.id} onSelect={() => openTool(t.id)} className="gap-3">
+                    <ToolTile name={t.name} category={t.category} size="sm" />
+                    <span className="flex-1 truncate">{t.name}</span>
+                    <StatusDot status={t.status} />
+                    {t.status !== "active" && <span className="sr-only">{STATUS_LABELS[t.status]}</span>}
+                    <span className="hidden font-mono text-[11px] text-muted-foreground group-data-selected/command-item:text-foreground sm:inline">
+                      {g.label}
+                    </span>
                   </CommandItem>
                 ))}
               </CommandGroup>
@@ -172,8 +173,8 @@ export function CommandMenu({ tools }: { tools: PaletteTool[] }) {
                 <CommandSeparator />
                 <CommandGroup heading="Jump to category">
                   {jumpTargets.map((c) => (
-                    <CommandItem key={c.slug} value={`jump-${c.slug}`} onSelect={() => jump(c.slug)}>
-                      <Hash aria-hidden />
+                    <CommandItem key={c.slug} value={`jump-${c.slug}`} onSelect={() => jump(c.slug)} className="gap-3">
+                      <JumpIcon slug={c.slug} />
                       {c.label}
                     </CommandItem>
                   ))}
