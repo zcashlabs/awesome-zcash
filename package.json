@@ -10,7 +10,8 @@
     "validate": "tsx scripts/validate.ts",
     "check-links": "tsx scripts/check-links.ts",
     "test:a11y": "playwright test",
-    "lighthouse": "tsx scripts/lighthouse.ts"
+    "lighthouse": "tsx scripts/lighthouse.ts",
+    "og-image": "tsx scripts/og-image.tsx"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

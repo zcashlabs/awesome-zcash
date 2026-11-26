@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { CATEGORIES, CATEGORY_SLUGS, STATUSES, STATUS_LABELS } from "@/lib/constants";
+import { CATEGORIES, CATEGORY_SLUGS, STATUSES, STATUS_LABELS } from "./constants";
 
 export { CATEGORIES, CATEGORY_SLUGS, STATUSES, STATUS_LABELS };
 

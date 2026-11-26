@@ -1,4 +1,4 @@
-import raw from "@/data/tools.json";
+import raw from "../data/tools.json";
 import {
   CATEGORIES,
   STATUSES,
@@ -6,8 +6,8 @@ import {
   type Category,
   type Status,
   type Tool,
-} from "@/lib/schema";
-import { compareTools, type ClientTool } from "@/lib/tool-sort";
+} from "./schema";
+import { compareTools, type ClientTool } from "./tool-sort";
 
 export { compareTools, type ClientTool };
 
@@ -77,4 +77,4 @@ export function clientTools(): ClientTool[] {
   }));
 }
 
-export { hostOf } from "@/lib/host";
+export { hostOf } from "./host";

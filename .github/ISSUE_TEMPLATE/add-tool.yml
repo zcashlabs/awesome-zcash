@@ -1,0 +1,104 @@
+name: Add a tool
+description: Suggest a Zcash tool for the directory
+title: "[Add tool]: "
+labels: ["add-tool"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a tool. Please use the official URL and add at least one source link. Token or coin launches are not listed.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The tool's display name.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: The official website (https).
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Source repository
+      description: Link to the source code, if public.
+      placeholder: https://github.com/...
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - "Wallets"
+        - "Nodes and wallet servers"
+        - "Light-client infrastructure"
+        - "SDKs and libraries"
+        - "Dev tooling and local testnets"
+        - "Block explorers"
+        - "Payments and merchant tools"
+        - "Swaps and bridges"
+        - "Mining"
+        - "Data, analytics and APIs"
+        - "AI and agent tools"
+        - "Education and docs"
+        - "Privacy and research"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One factual sentence, 160 characters or less, no em dashes
+    validations:
+      required: true
+  - type: input
+    id: maintainer
+    attributes:
+      label: Maintainer
+      description: Team or person that maintains the tool.
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: SPDX id if known, for example MIT or Apache-2.0.
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - Active
+        - Maintenance
+        - Deprecated
+        - EOL
+  - type: input
+    id: platforms
+    attributes:
+      label: Platforms
+      description: Comma separated, for example ios, android, web, cli.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that confirm the tool exists and who maintains it
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The URL is the official one
+          required: true
+        - label: This is a tool, not a token or coin launch
+          required: true
+        - label: I have disclosed below if I work on this tool
+          required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Disclosure and notes
+      description: Say here if you work on this tool, and add anything else reviewers should know.

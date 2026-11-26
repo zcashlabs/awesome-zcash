@@ -7,6 +7,7 @@ import { StatusBadge } from "@/components/status-badge";
 import { Button } from "@/components/ui/button";
 import { CATEGORY_LABEL } from "@/lib/categories";
 import { hostOf, sameUrl } from "@/lib/host";
+import { siteName } from "@/lib/site";
 import { getTool, tools } from "@/lib/tools";
 
 export const dynamicParams = false;
@@ -24,8 +25,20 @@ export async function generateMetadata({ params }: PageProps<"/tools/[id]">): Pr
     title,
     description: tool.description,
     alternates: { canonical: `/tools/${tool.id}/` },
-    openGraph: { title, description: tool.description, url: `/tools/${tool.id}/`, type: "article" },
-    twitter: { title, description: tool.description },
+    openGraph: {
+      title,
+      description: tool.description,
+      url: `/tools/${tool.id}/`,
+      type: "article",
+      siteName,
+      images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: `${siteName}: a directory of Zcash tools` }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: tool.description,
+      images: ["/twitter-image.png"],
+    },
   };
 }
 

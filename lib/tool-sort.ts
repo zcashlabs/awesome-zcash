@@ -1,5 +1,5 @@
-import type { Status } from "@/lib/constants";
-import type { Tool } from "@/lib/schema";
+import type { Status } from "./constants";
+import type { Tool } from "./schema";
 
 export type ClientTool = Omit<Tool, "sources" | "notes" | "last_checked">;
 
