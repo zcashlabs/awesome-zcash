@@ -252,7 +252,7 @@ export function Directory({
               </a>
               <span className="text-sm font-normal text-muted-foreground">{g.tools.length}</span>
             </h2>
-            <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {g.tools.map((t) => (
                 <li key={t.id}>
                   <ToolCard tool={t} />

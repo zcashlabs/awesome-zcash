@@ -1,0 +1,4387 @@
+{
+  "generated_at": "2026-11-26T14:23:11.956Z",
+  "summary": {
+    "checked": 249,
+    "skipped_x_com": 8,
+    "ok": 243,
+    "blocked": 5,
+    "broken": 1,
+    "other_errors": 0
+  },
+  "results": [
+    {
+      "url": "https://3xpl.com/zcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://3xpl.com/zcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "3xpl",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://app.thorswap.finance/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://thorswap.finance/",
+      "error": null,
+      "refs": [
+        {
+          "id": "thorswap",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://appliedzcash.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://appliedzcash.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "appliedzcash",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://argos.sovright.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://argos.sovright.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "argos",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://bitquery.io/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://bitquery.io/",
+      "error": null,
+      "refs": [
+        {
+          "id": "bitquery",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://blockchair.com/zcash",
+      "outcome": "broken",
+      "status": null,
+      "method": "GET",
+      "finalUrl": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "refs": [
+        {
+          "id": "blockchair",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://blockexplorer.one/zcash/mainnet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://blockexplorer.one/zcash/mainnet",
+      "error": null,
+      "refs": [
+        {
+          "id": "blockexplorer-one",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://brave.com/wallet/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://brave.com/wallet/",
+      "error": null,
+      "refs": [
+        {
+          "id": "brave",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://cakewallet.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://cakewallet.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "cake",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://dex.decred.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://dex.decred.org/",
+      "error": null,
+      "refs": [
+        {
+          "id": "dcrdex",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://docs.coinmetrics.io/info/assets/zec",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://kb.talostrading.com/login?redirect=%2Fcoinmetrics%2Finfo%2Fassets%2Fzec",
+      "error": null,
+      "refs": [
+        {
+          "id": "coinmetrics",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://edge.app/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://edge.app/",
+      "error": null,
+      "refs": [
+        {
+          "id": "edge",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://fauzec.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://fauzec.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "fauzec",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://flexa.co/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://flexa.co/",
+      "error": null,
+      "refs": [
+        {
+          "id": "flexa",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://forum.zcashcommunity.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://forum.zcashcommunity.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "forum",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139",
+      "error": null,
+      "refs": [
+        {
+          "id": "zkool",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://foundrydigital.com/foundry-zcash-pool/",
+      "outcome": "blocked",
+      "status": 403,
+      "method": "GET",
+      "finalUrl": "https://foundrydigital.com/foundry-zcash-pool/",
+      "error": null,
+      "refs": [
+        {
+          "id": "foundry-zec",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://free2z.cash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://free2z.cash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "free2z",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://frost.zfnd.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://frost.zfnd.org/",
+      "error": null,
+      "refs": [
+        {
+          "id": "frost",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://gemwallet.com/zcash-wallet/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://gemwallet.com/zcash-wallet/",
+      "error": null,
+      "refs": [
+        {
+          "id": "gem",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/0xOucan/leekwallet-zcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/0xOucan/leekwallet-zcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "leek",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/adityapk00/zecwallet-lite",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/adityapk00/zecwallet-lite",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecwallet-lite",
+          "field": "url"
+        },
+        {
+          "id": "zecwallet-lite",
+          "field": "repo"
+        },
+        {
+          "id": "zecwallet-lite",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/alvorado-lab/zec-wallet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/alvorado-lab/zec-wallet",
+      "error": null,
+      "refs": [
+        {
+          "id": "zec-wallet-flutter",
+          "field": "url"
+        },
+        {
+          "id": "zec-wallet-flutter",
+          "field": "repo"
+        },
+        {
+          "id": "zec-wallet-flutter",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Anoi-xyz/zephyr-sdk",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/Anoi-xyz/zephyr-sdk",
+      "error": null,
+      "refs": [
+        {
+          "id": "zephyr-sdk",
+          "field": "url"
+        },
+        {
+          "id": "zephyr-sdk",
+          "field": "repo"
+        },
+        {
+          "id": "zephyr-sdk",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/anoma/zillions",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/anoma/zillions",
+      "error": null,
+      "refs": [
+        {
+          "id": "zillions",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/atmospherelabs-dev/zipher-app",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/atmospherelabs-dev/zipher-app",
+      "error": null,
+      "refs": [
+        {
+          "id": "zipher",
+          "field": "url"
+        },
+        {
+          "id": "zipher",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/auzum197/pendrake-watch",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/auzum197/pendrake-watch",
+      "error": null,
+      "refs": [
+        {
+          "id": "pendrake",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/BitFalco21/shieldedscan",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/BitFalco21/shieldedscan",
+      "error": null,
+      "refs": [
+        {
+          "id": "shieldedscan",
+          "field": "repo"
+        },
+        {
+          "id": "shieldedscan",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/BlockIo/sochain-mcp",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/BlockIo/sochain-mcp",
+      "error": null,
+      "refs": [
+        {
+          "id": "sochain",
+          "field": "sources"
+        },
+        {
+          "id": "sochain-mcp",
+          "field": "url"
+        },
+        {
+          "id": "sochain-mcp",
+          "field": "repo"
+        },
+        {
+          "id": "sochain-mcp",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/brave/brave-core",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/brave/brave-core",
+      "error": null,
+      "refs": [
+        {
+          "id": "brave",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/btcpay-zcash/btcpayserver-zcash-plugin",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/btcpay-zcash/btcpayserver-zcash-plugin",
+      "error": null,
+      "refs": [
+        {
+          "id": "btcpay-zcash",
+          "field": "url"
+        },
+        {
+          "id": "btcpay-zcash",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/cake-tech/cake_wallet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/cake-tech/cake_wallet",
+      "error": null,
+      "refs": [
+        {
+          "id": "cake",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/chainapsis/vizor-wallet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/chainapsis/vizor-wallet",
+      "error": null,
+      "refs": [
+        {
+          "id": "vizor",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ChainSafe/WebZjs",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ChainSafe/WebZjs",
+      "error": null,
+      "refs": [
+        {
+          "id": "webzjs",
+          "field": "url"
+        },
+        {
+          "id": "webzjs",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/EdgeApp/edge-react-gui",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/EdgeApp/edge-react-gui",
+      "error": null,
+      "refs": [
+        {
+          "id": "edge",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/equilibriumco/ziggurat-zcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/equilibriumco/ziggurat-zcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "ziggurat",
+          "field": "url"
+        },
+        {
+          "id": "ziggurat",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Frontier-Compute/zcash-ika",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/Frontier-Compute/zcash-ika",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-ika",
+          "field": "url"
+        },
+        {
+          "id": "zcash-ika",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gemwalletcom/wallet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/gemwalletcom/wallet",
+      "error": null,
+      "refs": [
+        {
+          "id": "gem",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/gustavovalverde/zpay",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/gustavovalverde/zpay",
+      "error": null,
+      "refs": [
+        {
+          "id": "zpay",
+          "field": "url"
+        },
+        {
+          "id": "zpay",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/heliaxdev/zcash-go",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/heliaxdev/zcash-go",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-go",
+          "field": "url"
+        },
+        {
+          "id": "zcash-go",
+          "field": "repo"
+        },
+        {
+          "id": "zcash-go",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/hhanh00/zkool2",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/hhanh00/zkool2",
+      "error": null,
+      "refs": [
+        {
+          "id": "zkool",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/hhanh00/zwallet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/hhanh00/zwallet",
+      "error": null,
+      "refs": [
+        {
+          "id": "ywallet",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/horizontalsystems/unstoppable-wallet-android",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/horizontalsystems/unstoppable-wallet-android",
+      "error": null,
+      "refs": [
+        {
+          "id": "unstoppable",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/JustShieldMe/Cyze",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/JustShieldMe/Cyze",
+      "error": null,
+      "refs": [
+        {
+          "id": "cyze",
+          "field": "url"
+        },
+        {
+          "id": "cyze",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/KeystoneHQ/keystone3-firmware",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/KeystoneHQ/keystone3-firmware",
+      "error": null,
+      "refs": [
+        {
+          "id": "keystone",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/LEONINE-DAO/Nozy-wallet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/LEONINE-DAO/Nozy-wallet",
+      "error": null,
+      "refs": [
+        {
+          "id": "nozy",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/massadoptionorg/My-First-Zcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/massadoptionorg/My-First-Zcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "my-first-zcash",
+          "field": "url"
+        },
+        {
+          "id": "my-first-zcash",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Michae2xl/openzcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/Michae2xl/openzcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "openzcash",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/milimithrandir/awesome-zecfi",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/milimithrandir/awesome-zecfi",
+      "error": null,
+      "refs": [
+        {
+          "id": "nighthawk",
+          "field": "sources"
+        },
+        {
+          "id": "paywithz",
+          "field": "sources"
+        },
+        {
+          "id": "near-intents",
+          "field": "sources"
+        },
+        {
+          "id": "maya",
+          "field": "sources"
+        },
+        {
+          "id": "thorchain",
+          "field": "sources"
+        },
+        {
+          "id": "zenzec",
+          "field": "sources"
+        },
+        {
+          "id": "ironwood-tracker",
+          "field": "sources"
+        },
+        {
+          "id": "tachyon",
+          "field": "sources"
+        },
+        {
+          "id": "crosslink",
+          "field": "sources"
+        },
+        {
+          "id": "qedit-zsa",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/mrtnetwork/zcash_dart",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/mrtnetwork/zcash_dart",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-dart",
+          "field": "url"
+        },
+        {
+          "id": "zcash-dart",
+          "field": "repo"
+        },
+        {
+          "id": "zcash-dart",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nerdcash/zcash-payment-service",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/nerdcash/zcash-payment-service",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-payment-service",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nighthawk-apps/nighthawk-wallet-android",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/nighthawk-apps/nighthawk-wallet-android",
+      "error": null,
+      "refs": [
+        {
+          "id": "nighthawk",
+          "field": "repo"
+        },
+        {
+          "id": "nighthawk",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nighthawk-apps/zcash-explorer",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/nighthawk-apps/zcash-explorer",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashexplorer",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NoirWallet/noir-wallet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/NoirWallet/noir-wallet",
+      "error": null,
+      "refs": [
+        {
+          "id": "noir",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/NoirWallet/noir-wallet-sdk",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/NoirWallet/noir-wallet-sdk",
+      "error": null,
+      "refs": [
+        {
+          "id": "noir-sdk",
+          "field": "url"
+        },
+        {
+          "id": "noir-sdk",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nufi-official/zcash-router-sdk",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/nufi-official/zcash-router-sdk",
+      "error": null,
+      "refs": [
+        {
+          "id": "router-sdk",
+          "field": "url"
+        },
+        {
+          "id": "router-sdk",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/QED-it",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/QED-it",
+      "error": null,
+      "refs": [
+        {
+          "id": "qedit-zsa",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/rotkonetworks/zafu",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/rotkonetworks/zafu",
+      "error": null,
+      "refs": [
+        {
+          "id": "zafu",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/RunOnFlux/ssp-wallet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/RunOnFlux/ssp-wallet",
+      "error": null,
+      "refs": [
+        {
+          "id": "ssp",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ruzcash/go-zcashblob",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ruzcash/go-zcashblob",
+      "error": null,
+      "refs": [
+        {
+          "id": "go-zcashblob",
+          "field": "url"
+        },
+        {
+          "id": "go-zcashblob",
+          "field": "repo"
+        },
+        {
+          "id": "go-zcashblob",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ruzcash/zaddr-wasm-parser",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ruzcash/zaddr-wasm-parser",
+      "error": null,
+      "refs": [
+        {
+          "id": "zaddr-wasm-parser",
+          "field": "url"
+        },
+        {
+          "id": "zaddr-wasm-parser",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/sovright/argos",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/sovright/argos",
+      "error": null,
+      "refs": [
+        {
+          "id": "argos",
+          "field": "repo"
+        },
+        {
+          "id": "argos",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/steemleo/leodex-shielded",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/steemleo/leodex-shielded",
+      "error": null,
+      "refs": [
+        {
+          "id": "leodex",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Steeve-Crypto/zshield-mcp",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/Steeve-Crypto/zshield-mcp",
+      "error": null,
+      "refs": [
+        {
+          "id": "zshield-mcp",
+          "field": "url"
+        },
+        {
+          "id": "zshield-mcp",
+          "field": "repo"
+        },
+        {
+          "id": "zshield-mcp",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/trezor/trezor-firmware",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/trezor/trezor-firmware",
+      "error": null,
+      "refs": [
+        {
+          "id": "trezor",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/vultisig",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/vultisig",
+      "error": null,
+      "refs": [
+        {
+          "id": "vultisig",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zakura-core/common",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zakura-core/common",
+      "error": null,
+      "refs": [
+        {
+          "id": "zakura-common",
+          "field": "url"
+        },
+        {
+          "id": "zakura-common",
+          "field": "repo"
+        },
+        {
+          "id": "zakura-common",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zakura-core/wallet-libraries",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zakura-core/wallet-libraries",
+      "error": null,
+      "refs": [
+        {
+          "id": "zakura-wallet-libraries",
+          "field": "url"
+        },
+        {
+          "id": "zakura-wallet-libraries",
+          "field": "repo"
+        },
+        {
+          "id": "zakura-wallet-libraries",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zakura-core/zakura",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zakura-core/zakura",
+      "error": null,
+      "refs": [
+        {
+          "id": "zakura",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/halo2",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/halo2",
+      "error": null,
+      "refs": [
+        {
+          "id": "halo2",
+          "field": "repo"
+        },
+        {
+          "id": "halo2",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/integration-tests",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/integration-tests",
+      "error": null,
+      "refs": [
+        {
+          "id": "integration-tests",
+          "field": "url"
+        },
+        {
+          "id": "integration-tests",
+          "field": "repo"
+        },
+        {
+          "id": "integration-tests",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/ironwood",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/ironwood",
+      "error": null,
+      "refs": [
+        {
+          "id": "ironwood-fv",
+          "field": "url"
+        },
+        {
+          "id": "ironwood-fv",
+          "field": "repo"
+        },
+        {
+          "id": "ironwood-fv",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/librustzcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/librustzcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "librustzcash",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/lightwallet-protocol",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/lightwallet-protocol",
+      "error": null,
+      "refs": [
+        {
+          "id": "lightwallet-protocol",
+          "field": "url"
+        },
+        {
+          "id": "lightwallet-protocol",
+          "field": "repo"
+        },
+        {
+          "id": "lightwallet-protocol",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/lightwalletd",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/lightwalletd",
+      "error": null,
+      "refs": [
+        {
+          "id": "lightwalletd",
+          "field": "repo"
+        },
+        {
+          "id": "lightwalletd",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/orchard",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/orchard",
+      "error": null,
+      "refs": [
+        {
+          "id": "orchard",
+          "field": "url"
+        },
+        {
+          "id": "orchard",
+          "field": "repo"
+        },
+        {
+          "id": "orchard",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/pqzcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/pqzcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "pqzcash",
+          "field": "url"
+        },
+        {
+          "id": "pqzcash",
+          "field": "repo"
+        },
+        {
+          "id": "pqzcash",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/sapling-crypto",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/sapling-crypto",
+      "error": null,
+      "refs": [
+        {
+          "id": "sapling-crypto",
+          "field": "url"
+        },
+        {
+          "id": "sapling-crypto",
+          "field": "repo"
+        },
+        {
+          "id": "sapling-crypto",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/zallet",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/zallet",
+      "error": null,
+      "refs": [
+        {
+          "id": "zallet",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/zcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/zcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashd",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/zcash-android-wallet-sdk",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/zcash-android-wallet-sdk",
+      "error": null,
+      "refs": [
+        {
+          "id": "android-sdk",
+          "field": "url"
+        },
+        {
+          "id": "android-sdk",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/zcash-devtool",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/zcash-devtool",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-devtool",
+          "field": "url"
+        },
+        {
+          "id": "zcash-devtool",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/zcash-swift-wallet-sdk",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/zcash-swift-wallet-sdk",
+      "error": null,
+      "refs": [
+        {
+          "id": "swift-sdk",
+          "field": "url"
+        },
+        {
+          "id": "swift-sdk",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/zcash-test-vectors",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/zcash-test-vectors",
+      "error": null,
+      "refs": [
+        {
+          "id": "test-vectors",
+          "field": "url"
+        },
+        {
+          "id": "test-vectors",
+          "field": "repo"
+        },
+        {
+          "id": "test-vectors",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/zewif",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/zewif",
+      "error": null,
+      "refs": [
+        {
+          "id": "zewif",
+          "field": "url"
+        },
+        {
+          "id": "zewif",
+          "field": "repo"
+        },
+        {
+          "id": "zewif",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/zewif-zcashd",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/zewif-zcashd",
+      "error": null,
+      "refs": [
+        {
+          "id": "zewif",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcash/zips",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcash/zips",
+      "error": null,
+      "refs": [
+        {
+          "id": "zips",
+          "field": "repo"
+        },
+        {
+          "id": "zips",
+          "field": "sources"
+        },
+        {
+          "id": "protocol-spec",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashCommunityGrants/arboretum-notes",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashCommunityGrants/arboretum-notes",
+      "error": null,
+      "refs": [
+        {
+          "id": "arborist-notes",
+          "field": "url"
+        },
+        {
+          "id": "arborist-notes",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashCommunityGrants/WebZjs",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashCommunityGrants/WebZjs",
+      "error": null,
+      "refs": [
+        {
+          "id": "metamask-snap",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashFoundation/frost",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashFoundation/frost",
+      "error": null,
+      "refs": [
+        {
+          "id": "frost",
+          "field": "repo"
+        },
+        {
+          "id": "frost",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashFoundation/frost-tools",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashFoundation/frost-tools",
+      "error": null,
+      "refs": [
+        {
+          "id": "frost-tools",
+          "field": "url"
+        },
+        {
+          "id": "frost-tools",
+          "field": "repo"
+        },
+        {
+          "id": "frost-tools",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashFoundation/zcash_script",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashFoundation/zcash_script",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-script",
+          "field": "url"
+        },
+        {
+          "id": "zcash-script",
+          "field": "repo"
+        },
+        {
+          "id": "zcash-script",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashFoundation/zebra",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashFoundation/zebra",
+      "error": null,
+      "refs": [
+        {
+          "id": "zebra",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashFoundation/zebra-launcher",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashFoundation/zebra-launcher",
+      "error": null,
+      "refs": [
+        {
+          "id": "zebra-launcher",
+          "field": "url"
+        },
+        {
+          "id": "zebra-launcher",
+          "field": "repo"
+        },
+        {
+          "id": "zebra-launcher",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashFoundation/zebra/releases",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashFoundation/zebra/releases",
+      "error": null,
+      "refs": [
+        {
+          "id": "zebra",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashFoundation/zeeder",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashFoundation/zeeder",
+      "error": null,
+      "refs": [
+        {
+          "id": "zeeder",
+          "field": "url"
+        },
+        {
+          "id": "zeeder",
+          "field": "repo"
+        },
+        {
+          "id": "zeeder",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashFoundation/zinder",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashFoundation/zinder",
+      "error": null,
+      "refs": [
+        {
+          "id": "zinder",
+          "field": "url"
+        },
+        {
+          "id": "zinder",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZcashFoundation/zt",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZcashFoundation/zt",
+      "error": null,
+      "refs": [
+        {
+          "id": "zt",
+          "field": "url"
+        },
+        {
+          "id": "zt",
+          "field": "repo"
+        },
+        {
+          "id": "zt",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcashlabs/tachyon-payments",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcashlabs/tachyon-payments",
+      "error": null,
+      "refs": [
+        {
+          "id": "tachyon-payments",
+          "field": "url"
+        },
+        {
+          "id": "tachyon-payments",
+          "field": "repo"
+        },
+        {
+          "id": "tachyon-payments",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcashlabs/thus-spoke-zakura",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcashlabs/thus-spoke-zakura",
+      "error": null,
+      "refs": [
+        {
+          "id": "ths",
+          "field": "url"
+        },
+        {
+          "id": "ths",
+          "field": "repo"
+        },
+        {
+          "id": "ths",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcashlabs/zcash-skills",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcashlabs/zcash-skills",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-skills",
+          "field": "url"
+        },
+        {
+          "id": "zcash-skills",
+          "field": "repo"
+        },
+        {
+          "id": "zcash-skills",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcashlabs/zcash-walletsync-bench",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcashlabs/zcash-walletsync-bench",
+      "error": null,
+      "refs": [
+        {
+          "id": "walletsync-bench",
+          "field": "url"
+        },
+        {
+          "id": "walletsync-bench",
+          "field": "repo"
+        },
+        {
+          "id": "walletsync-bench",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcashlabs/zcashjs",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcashlabs/zcashjs",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashjs",
+          "field": "repo"
+        },
+        {
+          "id": "zcashjs",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcashlabs/zovereign",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcashlabs/zovereign",
+      "error": null,
+      "refs": [
+        {
+          "id": "zovereign",
+          "field": "url"
+        },
+        {
+          "id": "zovereign",
+          "field": "repo"
+        },
+        {
+          "id": "zovereign",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zcashlabs/ztreamer",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zcashlabs/ztreamer",
+      "error": null,
+      "refs": [
+        {
+          "id": "ztreamer",
+          "field": "url"
+        },
+        {
+          "id": "ztreamer",
+          "field": "repo"
+        },
+        {
+          "id": "ztreamer",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zecdev",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zecdev",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecdev",
+          "field": "url"
+        },
+        {
+          "id": "zecdev",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZecHub/zechub",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZecHub/zechub",
+      "error": null,
+      "refs": [
+        {
+          "id": "zechub",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zecky-app",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zecky-app",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecky",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zecrocks/zecd",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zecrocks/zecd",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecd",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zecrocks/zecping",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zecrocks/zecping",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecping",
+          "field": "url"
+        },
+        {
+          "id": "zecping",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zingolabs/zaino",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zingolabs/zaino",
+      "error": null,
+      "refs": [
+        {
+          "id": "zaino",
+          "field": "url"
+        },
+        {
+          "id": "zaino",
+          "field": "repo"
+        },
+        {
+          "id": "zaino",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zingolabs/zexcavator",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zingolabs/zexcavator",
+      "error": null,
+      "refs": [
+        {
+          "id": "zexcavator",
+          "field": "url"
+        },
+        {
+          "id": "zexcavator",
+          "field": "repo"
+        },
+        {
+          "id": "zexcavator",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zingolabs/zingo-mobile",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zingolabs/zingo-mobile",
+      "error": null,
+      "refs": [
+        {
+          "id": "zingo",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zingolabs/zingo-pc",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zingolabs/zingo-pc",
+      "error": null,
+      "refs": [
+        {
+          "id": "zingo-pc",
+          "field": "url"
+        },
+        {
+          "id": "zingo-pc",
+          "field": "repo"
+        },
+        {
+          "id": "zingo-pc",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zingolabs/zingolib",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zingolabs/zingolib",
+      "error": null,
+      "refs": [
+        {
+          "id": "zingo-cli",
+          "field": "url"
+        },
+        {
+          "id": "zingo-cli",
+          "field": "repo"
+        },
+        {
+          "id": "zingolib",
+          "field": "url"
+        },
+        {
+          "id": "zingolib",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/ZLabcash/zapp",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/ZLabcash/zapp",
+      "error": null,
+      "refs": [
+        {
+          "id": "zapp",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zodl-inc/pczt-ledger",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zodl-inc/pczt-ledger",
+      "error": null,
+      "refs": [
+        {
+          "id": "pczt-ledger",
+          "field": "url"
+        },
+        {
+          "id": "pczt-ledger",
+          "field": "repo"
+        },
+        {
+          "id": "pczt-ledger",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zodl-inc/slipstream",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zodl-inc/slipstream",
+      "error": null,
+      "refs": [
+        {
+          "id": "slipstream",
+          "field": "url"
+        },
+        {
+          "id": "slipstream",
+          "field": "repo"
+        },
+        {
+          "id": "slipstream",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zodl-inc/zcash-stack",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zodl-inc/zcash-stack",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-stack",
+          "field": "url"
+        },
+        {
+          "id": "zcash-stack",
+          "field": "repo"
+        },
+        {
+          "id": "zcash-stack",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zodl-inc/zodl-android",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zodl-inc/zodl-android",
+      "error": null,
+      "refs": [
+        {
+          "id": "zodl",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zodl-inc/zodl-ios",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zodl-inc/zodl-ios",
+      "error": null,
+      "refs": [
+        {
+          "id": "zodl",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zodl-inc/zodl-ohttp",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zodl-inc/zodl-ohttp",
+      "error": null,
+      "refs": [
+        {
+          "id": "zodl-ohttp",
+          "field": "url"
+        },
+        {
+          "id": "zodl-ohttp",
+          "field": "repo"
+        },
+        {
+          "id": "zodl-ohttp",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/zucchini-wallet/z-interface",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://github.com/zucchini-wallet/z-interface",
+      "error": null,
+      "refs": [
+        {
+          "id": "zucchini",
+          "field": "repo"
+        }
+      ]
+    },
+    {
+      "url": "https://hhanh00.github.io/zkool2/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://hhanh00.github.io/zkool2/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zkool",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://ironwood.zodl.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://ironwood.zodl.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "ironwood-tracker",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://keyst.one/zcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://keyst.one/zcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "keystone",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://leodex.io/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://leodex.io/",
+      "error": null,
+      "refs": [
+        {
+          "id": "leodex",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://luxor.tech/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://luxor.tech/",
+      "error": null,
+      "refs": [
+        {
+          "id": "luxor",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://mainnet.zcashexplorer.app/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://mainnet.zcashexplorer.app/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashexplorer",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://moca.app/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://moca.app/",
+      "error": null,
+      "refs": [
+        {
+          "id": "moca",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://nativeswap.io/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://nativeswap.io/",
+      "error": null,
+      "refs": [
+        {
+          "id": "nativeswap",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://near-intents.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://near-intents.org/",
+      "error": null,
+      "refs": [
+        {
+          "id": "near-intents",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://nerdcash.github.io/zcash-payment-service/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://nerdcash.github.io/zcash-payment-service/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-payment-service",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://nighthawkwallet.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://nighthawkwallet.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "nighthawk",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://nownodes.io/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://nownodes.io/",
+      "error": null,
+      "refs": [
+        {
+          "id": "nownodes",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://nowpayments.io/supported-coins/zcash-payments",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://nowpayments.io/supported-coins/zcash-payments",
+      "error": null,
+      "refs": [
+        {
+          "id": "nowpayments",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://openzcash.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://openzcash.org/zcg",
+      "error": null,
+      "refs": [
+        {
+          "id": "openzcash",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://paywithz.cash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://paywithz.cash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "paywithz",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://pendrake.app/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://pendrake.app/",
+      "error": null,
+      "refs": [
+        {
+          "id": "pendrake",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App",
+      "error": null,
+      "refs": [
+        {
+          "id": "ezcash",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://qed-it.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://qed-it.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "qedit-zsa",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://shieldedlabs.net/crosslink/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://shieldedlabs.net/crosslink/",
+      "error": null,
+      "refs": [
+        {
+          "id": "crosslink",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://shieldedscan.xyz/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://shieldedscan.xyz/",
+      "error": null,
+      "refs": [
+        {
+          "id": "shieldedscan",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/",
+      "error": null,
+      "refs": [
+        {
+          "id": "metamask-snap",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://sochain.com/zec",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://sochain.com/zec",
+      "error": null,
+      "refs": [
+        {
+          "id": "sochain",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://sspwallet.io/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://sspwallet.io/en",
+      "error": null,
+      "refs": [
+        {
+          "id": "ssp",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://swap.thorchain.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://swap.thorchain.org/",
+      "error": null,
+      "refs": [
+        {
+          "id": "thorchain",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://swapkit.dev/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://www.swapkit.dev/",
+      "error": null,
+      "refs": [
+        {
+          "id": "swapkit",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://tachyon.z.cash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://tachyon.z.cash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "tachyon",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://tipz.cash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://tipz.cash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "tipz",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://trezor.io/learn/supported-assets/other-cryptocurrencies/zcash-what-it-is-and-how-it-works-with-trezor",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://trezor.io/learn/supported-assets/other-cryptocurrencies/zcash-what-it-is-and-how-it-works-with-trezor",
+      "error": null,
+      "refs": [
+        {
+          "id": "trezor",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://unstoppable.money/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://unstoppable.money/",
+      "error": null,
+      "refs": [
+        {
+          "id": "unstoppable",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://v3.antpool.com/home",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://v3.antpool.com/home",
+      "error": null,
+      "refs": [
+        {
+          "id": "antpool",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://vizor.cash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://vizor.cash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "vizor",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://vultisig.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://vultisig.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "vultisig",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cipherpay.app/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://www.cipherpay.app/en",
+      "error": null,
+      "refs": [
+        {
+          "id": "cipherpay",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.justzappit.xyz/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://www.justzappit.xyz/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zapp",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ledger.com/coin/wallet/zcash",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://www.ledger.com/coin/wallet/zcash",
+      "error": null,
+      "refs": [
+        {
+          "id": "ledger",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.mayaprotocol.com/",
+      "outcome": "blocked",
+      "status": 403,
+      "method": "GET",
+      "finalUrl": "https://www.mayaprotocol.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "maya",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nozywallet.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://www.nozywallet.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "nozy",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.viabtc.com/en/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://www.viabtc.com/en/",
+      "error": null,
+      "refs": [
+        {
+          "id": "viabtc",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.zcashnames.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://www.zcashnames.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashnames",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.zec-os.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://www.zec-os.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zec-os",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.zenrocklabs.io/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zenrocklabs.io/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zenzec",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.zingolabs.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zingolabs.org/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zingo",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://www.zknoir.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://www.zknoir.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "noir",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://ywallet.app/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://ywallet.app/",
+      "error": null,
+      "refs": [
+        {
+          "id": "ywallet",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-org",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-org",
+          "field": "sources"
+        },
+        {
+          "id": "forum",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/bitquery/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/bitquery/",
+      "error": null,
+      "refs": [
+        {
+          "id": "bitquery",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/blockchair/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/blockchair/",
+      "error": null,
+      "refs": [
+        {
+          "id": "blockchair",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/edge-wallet/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/edge-wallet/",
+      "error": null,
+      "refs": [
+        {
+          "id": "edge",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/flexa/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/flexa/",
+      "error": null,
+      "refs": [
+        {
+          "id": "flexa",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/free2z/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/free2z/",
+      "error": null,
+      "refs": [
+        {
+          "id": "free2z",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/keystone/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/keystone/",
+      "error": null,
+      "refs": [
+        {
+          "id": "keystone",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/leodex/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/leodex/",
+      "error": null,
+      "refs": [
+        {
+          "id": "leodex",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/moca-wallet/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/moca-wallet/",
+      "error": null,
+      "refs": [
+        {
+          "id": "moca",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/noir-wallet/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/noir-wallet/",
+      "error": null,
+      "refs": [
+        {
+          "id": "noir",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/nownodes/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/nownodes/",
+      "error": null,
+      "refs": [
+        {
+          "id": "nownodes",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/openzcash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/openzcash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "openzcash",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/project-tachyon/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/project-tachyon/",
+      "error": null,
+      "refs": [
+        {
+          "id": "tachyon",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/swapkit/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/swapkit/",
+      "error": null,
+      "refs": [
+        {
+          "id": "swapkit",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/unstoppable/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/unstoppable/",
+      "error": null,
+      "refs": [
+        {
+          "id": "unstoppable",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/vizor/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/vizor/",
+      "error": null,
+      "refs": [
+        {
+          "id": "vizor",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/vultisig/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/vultisig/",
+      "error": null,
+      "refs": [
+        {
+          "id": "vultisig",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zakura/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zakura/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zakura",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zcash-community-grants/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zcash-community-grants/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcg",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zcash-info/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zcash-info/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashinfo",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zebra/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zebra/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zebra",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zec-block-explorer/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zec-block-explorer/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashexplorer",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zec-rocks/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zec-rocks/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zec-rocks",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zecblock/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zecblock/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecblock",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zecd/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zecd/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecd",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zgo/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zgo/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zgo",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zingo/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zingo/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zingo",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/ecosystem/zodl-wallet/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/ecosystem/zodl-wallet/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zodl",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://z.cash/support/zcashd-deprecation/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://z.cash/support/zcashd-deprecation/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashd",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zafu.pro/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zafu.pro/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zafu",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zakura.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zakura.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zakura",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.github.io/halo2/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.github.io/halo2/",
+      "error": null,
+      "refs": [
+        {
+          "id": "halo2",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.github.io/zallet/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.github.io/zallet/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zallet",
+          "field": "url"
+        },
+        {
+          "id": "zallet",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.github.io/zcash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.github.io/zcash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashd",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.github.io/zcash/user/end-of-life.html",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.github.io/zcash/user/end-of-life.html",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashd",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.leekwallet.xyz/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.leekwallet.xyz/",
+      "error": null,
+      "refs": [
+        {
+          "id": "leek",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.nym.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.nym.com/faucet",
+      "error": null,
+      "refs": [
+        {
+          "id": "nym-zcash",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.readthedocs.io/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.readthedocs.io/en/latest/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-docs",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.readthedocs.io/en/latest/lightwalletd/index.html",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.readthedocs.io/en/latest/lightwalletd/index.html",
+      "error": null,
+      "refs": [
+        {
+          "id": "lightwalletd",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.readthedocs.io/en/latest/rtd_pages/librustzcash_arch.html",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.readthedocs.io/en/latest/rtd_pages/librustzcash_arch.html",
+      "error": null,
+      "refs": [
+        {
+          "id": "librustzcash",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html",
+      "error": null,
+      "refs": [
+        {
+          "id": "mining-guide",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcash.space/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcash.space/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-space",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcashcommunitygrants.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcashcommunitygrants.org/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcg",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcashinfo.com/",
+      "outcome": "blocked",
+      "status": 403,
+      "method": "GET",
+      "finalUrl": "https://zcashinfo.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashinfo",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcashlabs.github.io/zcashjs/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcashlabs.github.io/zcashjs/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashjs",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zcashto.cash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zcashto.cash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashtocash",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zebra.zfnd.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zebra.zfnd.org/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zebra",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zec.2miners.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zec.2miners.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "2miners",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zec.nanopool.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zec.nanopool.org/",
+      "error": null,
+      "refs": [
+        {
+          "id": "nanopool",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zec.rocks/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zec.rocks/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zec-rocks",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zecblock.com/",
+      "outcome": "blocked",
+      "status": 429,
+      "method": "GET",
+      "finalUrl": "https://zecblock.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecblock",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zecd.org/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zecd.org/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecd",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecmap",
+          "field": "sources"
+        },
+        {
+          "id": "paywithz",
+          "field": "sources"
+        },
+        {
+          "id": "zechub-dashboard",
+          "field": "sources"
+        },
+        {
+          "id": "zechub",
+          "field": "url"
+        },
+        {
+          "id": "zechub",
+          "field": "sources"
+        },
+        {
+          "id": "zechub-visualizer",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/dashboard",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/dashboard",
+      "error": null,
+      "refs": [
+        {
+          "id": "zechub-dashboard",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/developers",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/developers",
+      "error": null,
+      "refs": [
+        {
+          "id": "zallet",
+          "field": "sources"
+        },
+        {
+          "id": "zecd",
+          "field": "sources"
+        },
+        {
+          "id": "lightwalletd",
+          "field": "sources"
+        },
+        {
+          "id": "zinder",
+          "field": "sources"
+        },
+        {
+          "id": "librustzcash",
+          "field": "sources"
+        },
+        {
+          "id": "android-sdk",
+          "field": "sources"
+        },
+        {
+          "id": "swift-sdk",
+          "field": "sources"
+        },
+        {
+          "id": "zcashjs",
+          "field": "sources"
+        },
+        {
+          "id": "webzjs",
+          "field": "sources"
+        },
+        {
+          "id": "zingolib",
+          "field": "sources"
+        },
+        {
+          "id": "noir-sdk",
+          "field": "sources"
+        },
+        {
+          "id": "zaddr-wasm-parser",
+          "field": "sources"
+        },
+        {
+          "id": "zecdev",
+          "field": "sources"
+        },
+        {
+          "id": "router-sdk",
+          "field": "sources"
+        },
+        {
+          "id": "zpay",
+          "field": "sources"
+        },
+        {
+          "id": "zcash-ika",
+          "field": "sources"
+        },
+        {
+          "id": "protocol-spec",
+          "field": "sources"
+        },
+        {
+          "id": "zcash-docs",
+          "field": "sources"
+        },
+        {
+          "id": "appliedzcash",
+          "field": "sources"
+        },
+        {
+          "id": "arborist-notes",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/dex",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/dex",
+      "error": null,
+      "refs": [
+        {
+          "id": "near-intents",
+          "field": "sources"
+        },
+        {
+          "id": "thorchain",
+          "field": "sources"
+        },
+        {
+          "id": "thorswap",
+          "field": "sources"
+        },
+        {
+          "id": "leodex",
+          "field": "sources"
+        },
+        {
+          "id": "nativeswap",
+          "field": "sources"
+        },
+        {
+          "id": "zcashtocash",
+          "field": "sources"
+        },
+        {
+          "id": "dcrdex",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/guides/maya-protocol",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/guides/maya-protocol",
+      "error": null,
+      "refs": [
+        {
+          "id": "maya",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/guides/zcash-devtool",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/guides/zcash-devtool",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcash-devtool",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/payment-processors",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/payment-processors",
+      "error": null,
+      "refs": [
+        {
+          "id": "cipherpay",
+          "field": "sources"
+        },
+        {
+          "id": "btcpay-zcash",
+          "field": "sources"
+        },
+        {
+          "id": "zcash-payment-service",
+          "field": "sources"
+        },
+        {
+          "id": "zgo",
+          "field": "sources"
+        },
+        {
+          "id": "flexa",
+          "field": "sources"
+        },
+        {
+          "id": "nowpayments",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/privacy-tools/nym-zcash-anonymity",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/privacy-tools/nym-zcash-anonymity",
+      "error": null,
+      "refs": [
+        {
+          "id": "nym-zcash",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/using-zcash/blockchain-explorers",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/using-zcash/blockchain-explorers",
+      "error": null,
+      "refs": [
+        {
+          "id": "zcashexplorer",
+          "field": "sources"
+        },
+        {
+          "id": "zecblock",
+          "field": "sources"
+        },
+        {
+          "id": "shieldedscan",
+          "field": "sources"
+        },
+        {
+          "id": "3xpl",
+          "field": "sources"
+        },
+        {
+          "id": "sochain",
+          "field": "sources"
+        },
+        {
+          "id": "zcashinfo",
+          "field": "sources"
+        },
+        {
+          "id": "zec-os",
+          "field": "sources"
+        },
+        {
+          "id": "zeczcash",
+          "field": "sources"
+        },
+        {
+          "id": "blockexplorer-one",
+          "field": "sources"
+        },
+        {
+          "id": "zexplorer",
+          "field": "sources"
+        },
+        {
+          "id": "zecstats",
+          "field": "sources"
+        },
+        {
+          "id": "sochain-mcp",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/using-zcash/faucets",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/using-zcash/faucets",
+      "error": null,
+      "refs": [
+        {
+          "id": "fauzec",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/using-zcash/payment-request-uris",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/using-zcash/payment-request-uris",
+      "error": null,
+      "refs": [
+        {
+          "id": "zip321",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/using-zcash/zcash-mining-pools",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/using-zcash/zcash-mining-pools",
+      "error": null,
+      "refs": [
+        {
+          "id": "luxor",
+          "field": "sources"
+        },
+        {
+          "id": "2miners",
+          "field": "sources"
+        },
+        {
+          "id": "nanopool",
+          "field": "sources"
+        },
+        {
+          "id": "viabtc",
+          "field": "sources"
+        },
+        {
+          "id": "antpool",
+          "field": "sources"
+        },
+        {
+          "id": "foundry-zec",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/visualizer",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/visualizer",
+      "error": null,
+      "refs": [
+        {
+          "id": "zechub-visualizer",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/wallets",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/wallets",
+      "error": null,
+      "refs": [
+        {
+          "id": "zodl",
+          "field": "sources"
+        },
+        {
+          "id": "zingo",
+          "field": "sources"
+        },
+        {
+          "id": "zingo-pc",
+          "field": "sources"
+        },
+        {
+          "id": "zingo-cli",
+          "field": "sources"
+        },
+        {
+          "id": "zkool",
+          "field": "sources"
+        },
+        {
+          "id": "ywallet",
+          "field": "sources"
+        },
+        {
+          "id": "edge",
+          "field": "sources"
+        },
+        {
+          "id": "unstoppable",
+          "field": "sources"
+        },
+        {
+          "id": "cake",
+          "field": "sources"
+        },
+        {
+          "id": "vizor",
+          "field": "sources"
+        },
+        {
+          "id": "noir",
+          "field": "sources"
+        },
+        {
+          "id": "zillions",
+          "field": "sources"
+        },
+        {
+          "id": "zucchini",
+          "field": "sources"
+        },
+        {
+          "id": "zafu",
+          "field": "sources"
+        },
+        {
+          "id": "zecky",
+          "field": "sources"
+        },
+        {
+          "id": "gem",
+          "field": "sources"
+        },
+        {
+          "id": "vultisig",
+          "field": "sources"
+        },
+        {
+          "id": "ssp",
+          "field": "sources"
+        },
+        {
+          "id": "brave",
+          "field": "sources"
+        },
+        {
+          "id": "keystone",
+          "field": "sources"
+        },
+        {
+          "id": "ledger",
+          "field": "sources"
+        },
+        {
+          "id": "trezor",
+          "field": "sources"
+        },
+        {
+          "id": "leek",
+          "field": "sources"
+        },
+        {
+          "id": "pendrake",
+          "field": "sources"
+        },
+        {
+          "id": "nozy",
+          "field": "sources"
+        },
+        {
+          "id": "zapp",
+          "field": "sources"
+        },
+        {
+          "id": "zipher",
+          "field": "sources"
+        },
+        {
+          "id": "metamask-snap",
+          "field": "sources"
+        },
+        {
+          "id": "argos",
+          "field": "sources"
+        },
+        {
+          "id": "ezcash",
+          "field": "sources"
+        },
+        {
+          "id": "zallet",
+          "field": "sources"
+        },
+        {
+          "id": "webzjs",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/zcash-community/community-projects",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/zcash-community/community-projects",
+      "error": null,
+      "refs": [
+        {
+          "id": "zafu",
+          "field": "sources"
+        },
+        {
+          "id": "pendrake",
+          "field": "sources"
+        },
+        {
+          "id": "nozy",
+          "field": "sources"
+        },
+        {
+          "id": "zapp",
+          "field": "sources"
+        },
+        {
+          "id": "cyze",
+          "field": "sources"
+        },
+        {
+          "id": "ztreamer",
+          "field": "sources"
+        },
+        {
+          "id": "zecping",
+          "field": "sources"
+        },
+        {
+          "id": "zecdev",
+          "field": "sources"
+        },
+        {
+          "id": "ziggurat",
+          "field": "sources"
+        },
+        {
+          "id": "zec-os",
+          "field": "sources"
+        },
+        {
+          "id": "cipherpay",
+          "field": "sources"
+        },
+        {
+          "id": "free2z",
+          "field": "sources"
+        },
+        {
+          "id": "tipz",
+          "field": "sources"
+        },
+        {
+          "id": "zcashnames",
+          "field": "sources"
+        },
+        {
+          "id": "zecmap",
+          "field": "sources"
+        },
+        {
+          "id": "zcashtocash",
+          "field": "sources"
+        },
+        {
+          "id": "dcrdex",
+          "field": "sources"
+        },
+        {
+          "id": "zecstats",
+          "field": "sources"
+        },
+        {
+          "id": "openzcash",
+          "field": "sources"
+        },
+        {
+          "id": "zcash-space",
+          "field": "sources"
+        },
+        {
+          "id": "zimppy",
+          "field": "sources"
+        },
+        {
+          "id": "my-first-zcash",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zechub.wiki/zcash-tech/full-nodes",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zechub.wiki/zcash-tech/full-nodes",
+      "error": null,
+      "refs": [
+        {
+          "id": "zebra",
+          "field": "sources"
+        },
+        {
+          "id": "zakura",
+          "field": "sources"
+        },
+        {
+          "id": "zaino",
+          "field": "sources"
+        },
+        {
+          "id": "mining-guide",
+          "field": "sources"
+        },
+        {
+          "id": "coinmetrics",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zecky.app/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zecky.app/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecky",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zecmap.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zecmap.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecmap",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zecstats.com/",
+      "outcome": "blocked",
+      "status": 403,
+      "method": "GET",
+      "finalUrl": "https://zecstats.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zecstats",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zeczcash.com/explorer",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zeczcash.com/explorer",
+      "error": null,
+      "refs": [
+        {
+          "id": "zeczcash",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zexplorer.app/testnet/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zexplorer.app/testnet",
+      "error": null,
+      "refs": [
+        {
+          "id": "zexplorer",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zgo.cash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zgo.cash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zgo",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zillions.money/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zillions.money/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zillions",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zimppy.xyz/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zimppy.xyz/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zimppy",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zips.z.cash/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zips.z.cash/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zips",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zips.z.cash/protocol/protocol.pdf",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zips.z.cash/protocol/protocol.pdf",
+      "error": null,
+      "refs": [
+        {
+          "id": "protocol-spec",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zips.z.cash/zip-0321",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zips.z.cash/zip-0321",
+      "error": null,
+      "refs": [
+        {
+          "id": "zip321",
+          "field": "url"
+        },
+        {
+          "id": "zip321",
+          "field": "sources"
+        }
+      ]
+    },
+    {
+      "url": "https://zodl.com/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zodl.com/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zodl",
+          "field": "url"
+        }
+      ]
+    },
+    {
+      "url": "https://zucchinifi.xyz/",
+      "outcome": "ok",
+      "status": 200,
+      "method": "HEAD",
+      "finalUrl": "https://zucchinifi.xyz/",
+      "error": null,
+      "refs": [
+        {
+          "id": "zucchini",
+          "field": "url"
+        }
+      ]
+    }
+  ]
+}

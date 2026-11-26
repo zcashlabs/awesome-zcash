@@ -1,10 +1,11 @@
 "use client";
 
 import { useRouter, usePathname } from "next/navigation";
-import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Hash, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
+  Command,
   CommandDialog,
   CommandEmpty,
   CommandGroup,
@@ -32,6 +33,20 @@ function getIsMac() {
   return /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent);
 }
 
+/**
+ * Every search term must appear in the name or the extra text.
+ * Returns 0 for no match; higher scores rank first (name prefix, then name, then elsewhere).
+ */
+function score(name: string, extra: string, terms: string[]) {
+  if (!terms.length) return 1;
+  const n = name.toLowerCase();
+  const all = `${n} ${extra.toLowerCase()}`;
+  if (!terms.every((t) => all.includes(t))) return 0;
+  if (n.startsWith(terms.join(" "))) return 3;
+  if (terms.every((t) => n.includes(t))) return 2;
+  return 1;
+}
+
 function prefersReducedMotion() {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
@@ -48,35 +63,60 @@ export function scrollToCategory(slug: string) {
 
 export function CommandMenu({ tools }: { tools: PaletteTool[] }) {
   const [open, setOpen] = useState(false);
+  const [search, setSearch] = useState("");
   const router = useRouter();
   const pathname = usePathname();
   const isMac = useSyncExternalStore(subscribeNoop, getIsMac, () => true);
+
+  const setOpenAndReset = useCallback((o: boolean) => {
+    setOpen(o);
+    if (!o) setSearch("");
+  }, []);
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (e.key.toLowerCase() === "k" && (e.metaKey || e.ctrlKey)) {
         e.preventDefault();
         setOpen((o) => !o);
+        setSearch("");
       }
     }
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
   }, []);
 
-  const jump = useCallback(
-    (slug: string) => {
-      setOpen(false);
-      if (pathname === "/") {
-        // Let the dialog close and restore focus first, then move to the section.
-        setTimeout(() => {
-          if (!scrollToCategory(slug)) window.dispatchEvent(new CustomEvent(JUMP_EVENT, { detail: slug }));
-        }, 0);
-      } else {
-        router.push(`/#${slug}`);
-      }
-    },
-    [pathname, router],
-  );
+  const { groups, jumpTargets } = useMemo(() => {
+    const terms = search.toLowerCase().split(/\s+/).filter(Boolean);
+    const groups = CATEGORIES.map((c) => {
+      const scored = tools
+        .filter((t) => t.category === c.slug)
+        .map((t) => ({ t, s: score(t.name, `${t.id} ${c.label} ${t.description}`, terms) }))
+        .filter((x) => x.s > 0);
+      // Keep the data order when not searching; otherwise best matches first.
+      if (terms.length) scored.sort((a, b) => b.s - a.s);
+      return { ...c, items: scored.map((x) => x.t), best: Math.max(0, ...scored.map((x) => x.s)) };
+    }).filter((g) => g.items.length > 0);
+    if (terms.length) groups.sort((a, b) => b.best - a.best);
+    const jumpTargets = CATEGORIES.filter((c) => score(c.label, "jump to category", terms) > 0);
+    return { groups, jumpTargets };
+  }, [search, tools]);
+
+  const openTool = (id: string) => {
+    setOpenAndReset(false);
+    router.push(`/tools/${id}/`);
+  };
+
+  const jump = (slug: string) => {
+    setOpenAndReset(false);
+    if (pathname === "/") {
+      // Let the dialog close and restore focus first, then move to the section.
+      setTimeout(() => {
+        if (!scrollToCategory(slug)) window.dispatchEvent(new CustomEvent(JUMP_EVENT, { detail: slug }));
+      }, 0);
+    } else {
+      router.push(`/#${slug}`);
+    }
+  };
 
   return (
     <>
@@ -97,28 +137,23 @@ export function CommandMenu({ tools }: { tools: PaletteTool[] }) {
       </Button>
       <CommandDialog
         open={open}
-        onOpenChange={setOpen}
+        onOpenChange={setOpenAndReset}
         title="Search Zcash tools"
         description="Type to find a tool, then press Enter to open its page."
       >
-        <CommandInput placeholder="Search tools and categories" aria-label="Search tools and categories" />
-        <CommandList className="max-h-[60vh]">
-          <CommandEmpty>No tools found.</CommandEmpty>
-          {CATEGORIES.map((c) => {
-            const items = tools.filter((t) => t.category === c.slug);
-            if (!items.length) return null;
-            return (
-              <CommandGroup key={c.slug} heading={c.label}>
-                {items.map((t) => (
-                  <CommandItem
-                    key={t.id}
-                    value={`${t.name} ${t.id}`}
-                    keywords={[c.label, t.description]}
-                    onSelect={() => {
-                      setOpen(false);
-                      router.push(`/tools/${t.id}/`);
-                    }}
-                  >
+        <Command shouldFilter={false}>
+          <CommandInput
+            value={search}
+            onValueChange={setSearch}
+            placeholder="Search tools and categories"
+            aria-label="Search tools and categories"
+          />
+          <CommandList className="max-h-[60vh]">
+            <CommandEmpty>No tools found.</CommandEmpty>
+            {groups.map((g) => (
+              <CommandGroup key={g.slug} heading={g.label}>
+                {g.items.map((t) => (
+                  <CommandItem key={t.id} value={t.id} onSelect={() => openTool(t.id)}>
                     <div className="flex min-w-0 flex-col">
                       <span className="flex items-center gap-2 font-medium">
                         {t.name}
@@ -135,18 +170,22 @@ export function CommandMenu({ tools }: { tools: PaletteTool[] }) {
                   </CommandItem>
                 ))}
               </CommandGroup>
-            );
-          })}
-          <CommandSeparator />
-          <CommandGroup heading="Jump to category">
-            {CATEGORIES.map((c) => (
-              <CommandItem key={c.slug} value={`jump ${c.label}`} onSelect={() => jump(c.slug)}>
-                <Hash aria-hidden />
-                {c.label}
-              </CommandItem>
             ))}
-          </CommandGroup>
-        </CommandList>
+            {jumpTargets.length > 0 && (
+              <>
+                <CommandSeparator />
+                <CommandGroup heading="Jump to category">
+                  {jumpTargets.map((c) => (
+                    <CommandItem key={c.slug} value={`jump-${c.slug}`} onSelect={() => jump(c.slug)}>
+                      <Hash aria-hidden />
+                      {c.label}
+                    </CommandItem>
+                  ))}
+                </CommandGroup>
+              </>
+            )}
+          </CommandList>
+        </Command>
       </CommandDialog>
     </>
   );

@@ -25,6 +25,16 @@ const HEADERS = {
 };
 const BLOCKED = new Set([401, 403, 429]);
 const BROKEN = new Set([404, 410]);
+// DNS failures and timeouts count as broken. Other network errors and 5xx are reported but do not fail.
+const BROKEN_ERRORS = new Set([
+  "timeout",
+  "ENOTFOUND",
+  "EAI_AGAIN",
+  "ETIMEDOUT",
+  "UND_ERR_CONNECT_TIMEOUT",
+  "UND_ERR_HEADERS_TIMEOUT",
+  "UND_ERR_BODY_TIMEOUT",
+]);
 
 const root = join(__dirname, "..");
 const tools = ToolsSchema.parse(JSON.parse(readFileSync(join(root, "data", "tools.json"), "utf8")));
@@ -93,7 +103,7 @@ async function check(url: string): Promise<Omit<Result, "refs">> {
     return { url, outcome, status: r.status, method: "GET", finalUrl: r.url, error: null };
   } catch (e) {
     const msg = describe(e);
-    const dnsOrTimeout = msg === "timeout" || msg === "ENOTFOUND" || msg === "EAI_AGAIN";
+    const dnsOrTimeout = BROKEN_ERRORS.has(msg);
     return {
       url,
       outcome: dnsOrTimeout ? "broken" : "error",
