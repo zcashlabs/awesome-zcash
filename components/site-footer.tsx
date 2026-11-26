@@ -1,39 +1,51 @@
-import { repoUrl } from "@/lib/site";
+import Link from "next/link";
+import { LogoMark } from "@/components/site-bits";
+import { Separator } from "@/components/ui/separator";
+import { addToolUrl, repoUrl, siteName } from "@/lib/site";
 import { lastChecked, tools } from "@/lib/tools";
+
+const linkClass = "text-muted-foreground transition-colors hover:text-foreground";
 
 export function SiteFooter() {
   const all = [...tools].sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" }));
   return (
-    <footer className="mt-16 border-t bg-muted/40">
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
-        <div className="flex flex-col gap-2 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            Inspired by{" "}
-            <a href="https://eth.sh" className="text-zec-text underline underline-offset-4" target="_blank" rel="noopener noreferrer">
-              ETH.sh
-            </a>
-            . Source on{" "}
-            <a href={repoUrl} className="text-zec-text underline underline-offset-4" target="_blank" rel="noopener noreferrer">
+    <footer className="mt-24 border-t">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
+        <div className="flex flex-col justify-between gap-8 md:flex-row">
+          <div className="max-w-sm">
+            <p className="flex items-center gap-2.5 font-semibold">
+              <LogoMark />
+              {siteName}
+            </p>
+            <p className="mt-3 text-sm text-muted-foreground">
+              A community directory of Zcash wallets, nodes, SDKs, explorers and developer tools. Data lives in the
+              awesome-zcash repository and was last checked{" "}
+              <time dateTime={lastChecked()} className="font-mono">
+                {lastChecked()}
+              </time>
+              .
+            </p>
+          </div>
+          <nav aria-label="Footer" className="flex gap-6 text-sm">
+            <a href={repoUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>
               GitHub
             </a>
-            .
-          </p>
-          <p>
-            Data last checked <time dateTime={lastChecked()}>{lastChecked()}</time>.
-          </p>
+            <a href={addToolUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>
+              Add a tool
+            </a>
+            <a href="/llms.txt" className={linkClass}>
+              llms.txt
+            </a>
+          </nav>
         </div>
-        <h2 className="mt-8 text-sm font-semibold">All tools</h2>
-        <ul className="mt-3 columns-2 gap-6 text-sm sm:columns-3 md:columns-4 lg:columns-6">
+        <Separator className="my-8" />
+        <h2 className="font-mono text-xs tracking-wider text-muted-foreground uppercase">All tools</h2>
+        <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-sm">
           {all.map((t) => (
-            <li key={t.id} className="break-inside-avoid py-0.5">
-              <a
-                href={t.url}
-                className="text-muted-foreground hover:text-foreground hover:underline"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+            <li key={t.id}>
+              <Link href={`/tools/${t.id}/`} prefetch={false} className={linkClass}>
                 {t.name}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
