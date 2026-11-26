@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-26T14:23:11.956Z",
+  "generated_at": "2026-11-26T16:59:45.530Z",
   "summary": {
     "checked": 249,
     "skipped_x_com": 8,
-    "ok": 243,
-    "blocked": 5,
+    "ok": 242,
+    "blocked": 6,
     "broken": 1,
     "other_errors": 0
   },
   "results": [
     {
       "url": "https://3xpl.com/zcash",
-      "outcome": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "outcome": "blocked",
+      "status": 429,
+      "method": "GET",
       "finalUrl": "https://3xpl.com/zcash",
       "error": null,
       "refs": [

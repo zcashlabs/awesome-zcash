@@ -237,7 +237,7 @@ export function Directory({ tools, topTags, categoryCounts }: DirectoryProps) {
                   aria-pressed={filters.category === c.slug}
                   className={chip}
                 >
-                  {c.label} <span className="font-mono opacity-80">{c.count}</span>
+                  {c.label} <span className="font-mono">{c.count}</span>
                 </button>
               ))}
             </div>
@@ -251,7 +251,7 @@ export function Directory({ tools, topTags, categoryCounts }: DirectoryProps) {
                   onClick={() => toggleTag(tag)}
                   className="shrink-0 rounded border bg-muted/50 px-1.5 py-0.5 font-mono text-[11px] text-muted-foreground transition-colors hover:text-foreground aria-pressed:border-transparent aria-pressed:bg-primary aria-pressed:text-primary-foreground"
                 >
-                  {tag} <span className="opacity-80">{count}</span>
+                  {tag} <span>{count}</span>
                 </button>
               ))}
             </div>
