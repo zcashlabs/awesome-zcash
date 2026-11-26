@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils";
 import { STATUS_BADGE_CLASS, STATUS_DOT_CLASS, STATUS_LABELS } from "@/lib/categories";
-import type { Status } from "@/lib/schema";
+import type { Status } from "@/lib/constants";
 
 export function StatusBadge({ status, className }: { status: Status; className?: string }) {
   return (

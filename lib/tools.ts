@@ -7,23 +7,12 @@ import {
   type Status,
   type Tool,
 } from "@/lib/schema";
+import { compareTools, type ClientTool } from "@/lib/tool-sort";
+
+export { compareTools, type ClientTool };
 
 // Parsed at build time. A bad data file throws here and fails `npm run build`.
 export const tools: Tool[] = ToolsSchema.parse(raw);
-
-const STATUS_ORDER: Record<Status, number> = {
-  active: 0,
-  maintenance: 1,
-  deprecated: 2,
-  eol: 2,
-};
-
-export function compareTools(a: Pick<Tool, "status" | "name">, b: Pick<Tool, "status" | "name">) {
-  return (
-    STATUS_ORDER[a.status] - STATUS_ORDER[b.status] ||
-    a.name.localeCompare(b.name, "en", { sensitivity: "base" })
-  );
-}
 
 export function getTool(id: string): Tool | undefined {
   return tools.find((t) => t.id === id);
@@ -69,8 +58,6 @@ export function lastChecked(): string {
   return tools.reduce((max, t) => (t.last_checked > max ? t.last_checked : max), "");
 }
 
-export type ClientTool = Omit<Tool, "sources" | "notes" | "last_checked">;
-
 /** Trimmed projection for client components. Drops sources, notes and last_checked. */
 export function clientTools(): ClientTool[] {
   return tools.map((t) => ({
@@ -90,10 +77,4 @@ export function clientTools(): ClientTool[] {
   }));
 }
 
-export function hostOf(url: string): string {
-  try {
-    return new URL(url).hostname.replace(/^www\./, "");
-  } catch {
-    return url;
-  }
-}
+export { hostOf } from "@/lib/host";

@@ -13,7 +13,7 @@ import {
   CommandList,
   CommandSeparator,
 } from "@/components/ui/command";
-import { CATEGORIES, STATUS_LABELS, type Category, type Status } from "@/lib/schema";
+import { CATEGORIES, STATUS_LABELS, type Category, type Status } from "@/lib/constants";
 
 export interface PaletteTool {
   id: string;

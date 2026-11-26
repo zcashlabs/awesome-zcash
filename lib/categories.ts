@@ -1,4 +1,4 @@
-import { CATEGORIES, STATUS_LABELS, type Category, type Status } from "@/lib/schema";
+import { CATEGORIES, STATUS_LABELS, type Category, type Status } from "@/lib/constants";
 
 export const CATEGORY_LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.slug, c.label])) as Record<
   Category,
