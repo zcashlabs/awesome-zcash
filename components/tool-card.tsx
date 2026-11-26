@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { motion, useReducedMotion } from "motion/react";
 import { Globe, ShieldQuestion } from "lucide-react";
 import { GitHubIcon } from "@/components/github-icon";
 import { StatusLabel, ToolTile } from "@/components/site-bits";
@@ -38,28 +37,13 @@ function IconLink({ href, label, children }: { href: string; label: string; chil
   );
 }
 
-export function ToolCard({
-  tool,
-  featured = false,
-  inPresence = false,
-}: {
-  tool: ClientTool;
-  featured?: boolean;
-  /** Set when rendered inside AnimatePresence so new cards fade in and removed ones fade out. */
-  inPresence?: boolean;
-}) {
-  const reduce = useReducedMotion();
+export function ToolCard({ tool, featured = false }: { tool: ClientTool; featured?: boolean }) {
   const retired = tool.status === "deprecated" || tool.status === "eol";
   const showSource = tool.repo && !sameUrl(tool.repo, tool.url);
   const extra = tool.tags.length - MAX_TAGS;
 
   return (
-    <motion.article
-      layout={inPresence && !reduce ? "position" : false}
-      initial={inPresence && !reduce ? { opacity: 0, y: 8 } : false}
-      animate={{ opacity: 1, y: 0 }}
-      exit={reduce ? { opacity: 0, transition: { duration: 0 } } : { opacity: 0, scale: 0.98 }}
-      transition={{ duration: reduce ? 0 : 0.2 }}
+    <article
       onMouseMove={onMove}
       className={cn(
         "spotlight group flex h-full flex-col rounded-xl border bg-card shadow-card transition-[translate,border-color,box-shadow] duration-200 focus-within:border-zec/50 hover:-translate-y-0.5 hover:border-zec/40 hover:shadow-[0_0_0_1px_oklch(0.82_0.16_80/12%),0_16px_40px_-20px_oklch(0.82_0.16_80/35%)]",
@@ -150,6 +134,6 @@ export function ToolCard({
           )}
         </div>
       </div>
-    </motion.article>
+    </article>
   );
 }
