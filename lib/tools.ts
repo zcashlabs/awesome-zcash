@@ -78,3 +78,22 @@ export function clientTools(): ClientTool[] {
 }
 
 export { hostOf } from "./host";
+
+export function activeCount(): number {
+  return tools.filter((t) => t.status === "active").length;
+}
+
+/** Month and year of the newest last_checked date, for example "Nov 2026". */
+export function lastCheckedLabel(): string {
+  const d = lastChecked();
+  if (!d) return "";
+  return new Date(`${d}T00:00:00Z`).toLocaleString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
+}
+
+export const FEATURED_IDS = ["zodl", "zebra", "zingo", "zechub"] as const;
+
+/** Featured tools by id; ids missing from the data are skipped. */
+export function featuredTools(): ClientTool[] {
+  const all = clientTools();
+  return FEATURED_IDS.map((id) => all.find((t) => t.id === id)).filter((t): t is ClientTool => !!t);
+}

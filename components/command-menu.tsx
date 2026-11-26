@@ -3,7 +3,7 @@
 import { useRouter, usePathname } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Hash, Search } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Kbd } from "@/components/site-bits";
 import {
   Command,
   CommandDialog,
@@ -120,21 +120,17 @@ export function CommandMenu({ tools }: { tools: PaletteTool[] }) {
 
   return (
     <>
-      <Button
-        variant="outline"
-        className="h-9 justify-between gap-3 px-3 text-muted-foreground sm:w-56"
+      <button
+        type="button"
         onClick={() => setOpen(true)}
         aria-label="Search tools"
         aria-keyshortcuts={isMac ? "Meta+K" : "Control+K"}
+        className="flex h-9 items-center gap-2 rounded-lg border bg-surface/60 pr-1.5 pl-3 text-sm text-muted-foreground transition-colors hover:border-foreground/20 hover:text-foreground sm:w-56"
       >
-        <span className="flex items-center gap-2">
-          <Search className="size-4" aria-hidden />
-          <span className="hidden sm:inline">Search tools</span>
-        </span>
-        <kbd className="hidden rounded border border-input bg-muted px-1.5 font-mono text-xs text-foreground sm:inline">
-          {isMac ? "⌘K" : "Ctrl K"}
-        </kbd>
-      </Button>
+        <Search className="size-4" aria-hidden />
+        <span className="hidden flex-1 text-left sm:inline">Search tools</span>
+        <Kbd className="hidden sm:inline-flex">{isMac ? "⌘K" : "Ctrl K"}</Kbd>
+      </button>
       <CommandDialog
         open={open}
         onOpenChange={setOpenAndReset}

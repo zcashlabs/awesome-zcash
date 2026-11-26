@@ -1,9 +1,21 @@
-import { Suspense } from "react";
-import { ArrowDown, Plus } from "lucide-react";
-import { Directory, DirectoryFromUrl, type DirectoryProps } from "@/components/directory/directory";
+import { Plus } from "lucide-react";
+import { Directory, type DirectoryProps } from "@/components/directory/directory";
+import { FiltersProvider } from "@/components/directory/filters-context";
+import { Hero } from "@/components/home/hero";
+import { StatStrip } from "@/components/home/stat-strip";
+import { ToolCard } from "@/components/tool-card";
 import { Button } from "@/components/ui/button";
-import { addToolUrl, siteName, siteUrl } from "@/lib/site";
-import { categoryCounts, clientTools, tagCounts, tools, usedCategoryCount } from "@/lib/tools";
+import { addToolUrl, repoUrl, siteName, siteUrl } from "@/lib/site";
+import {
+  activeCount,
+  categoryCounts,
+  clientTools,
+  featuredTools,
+  lastCheckedLabel,
+  tagCounts,
+  tools,
+  usedCategoryCount,
+} from "@/lib/tools";
 
 export default function Home() {
   const props: DirectoryProps = {
@@ -11,7 +23,7 @@ export default function Home() {
     topTags: tagCounts().slice(0, 24),
     categoryCounts: categoryCounts(),
   };
-  const categoriesUsed = usedCategoryCount();
+  const featured = featuredTools();
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -27,58 +39,64 @@ export default function Home() {
   };
 
   return (
-    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+    <FiltersProvider>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
-      <section aria-labelledby="hero-heading" className="py-12 sm:py-16">
-        <p className="mb-3 inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium text-muted-foreground">
-          <span aria-hidden className="size-2 rounded-full bg-primary" />
-          {tools.length} tools in {categoriesUsed} categories
-        </p>
-        <h1 id="hero-heading" className="text-4xl font-bold tracking-tight sm:text-5xl">
-          {siteName}
-        </h1>
-        <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-          Wallets, nodes, SDKs, explorers and dev tools for Zcash, in one directory.
-        </p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Button asChild size="lg" className="h-10 bg-primary px-4 text-primary-foreground hover:brightness-105">
-            <a href="#directory">
-              <ArrowDown aria-hidden />
-              Browse tools
-            </a>
-          </Button>
-          <Button asChild size="lg" variant="outline" className="h-10 border-input px-4">
-            <a href={addToolUrl} target="_blank" rel="noopener noreferrer">
-              <Plus aria-hidden />
+      <Hero toolCount={tools.length} updatedLabel={lastCheckedLabel()} addToolUrl={addToolUrl} />
+
+      <StatStrip
+        tools={tools.length}
+        categories={usedCategoryCount()}
+        active={activeCount()}
+        repoUrl={repoUrl}
+      />
+
+      {featured.length > 0 && (
+        <section aria-labelledby="featured-heading" className="mx-auto mt-20 max-w-7xl px-4 sm:px-6">
+          <div className="mb-5">
+            <h2 id="featured-heading" className="text-2xl font-semibold tracking-tight">
+              Start here
+            </h2>
+            <p className="mt-1 text-sm text-muted-foreground">Widely used tools across wallets, nodes and docs.</p>
+          </div>
+          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {featured.map((t) => (
+              <li key={t.id}>
+                <ToolCard tool={t} featured />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <Directory {...props} />
+
+      <section
+        aria-labelledby="submit-heading"
+        className="relative mx-auto mt-24 max-w-7xl overflow-hidden px-4 sm:px-6"
+      >
+        <div className="gradient-border relative overflow-hidden rounded-2xl border bg-card p-8 shadow-card sm:p-10">
+          <div className="hero-glow pointer-events-none absolute inset-0" aria-hidden />
+          <div className="relative">
+            <h2 id="submit-heading" className="text-2xl font-semibold tracking-tight">
               Add a tool
-            </a>
-          </Button>
+            </h2>
+            <p className="mt-2 max-w-2xl text-muted-foreground">
+              Send the official URL, at least one source link and a factual one-line description; token or
+              coin launches are not listed.
+            </p>
+            <Button asChild variant="zec" className="mt-6 h-10 px-5">
+              <a href={addToolUrl} target="_blank" rel="noopener noreferrer">
+                <Plus aria-hidden />
+                Open the submission form
+              </a>
+            </Button>
+          </div>
         </div>
       </section>
-
-      <Suspense fallback={<Directory {...props} />}>
-        <DirectoryFromUrl {...props} />
-      </Suspense>
-
-      <section aria-labelledby="submit-heading" className="mt-20 rounded-2xl border bg-muted/40 p-8 sm:p-10">
-        <h2 id="submit-heading" className="text-2xl font-semibold tracking-tight">
-          Add a tool
-        </h2>
-        <p className="mt-2 max-w-2xl text-muted-foreground">
-          Send the official URL, at least one source link and a factual one-line description; token or
-          coin launches are not listed.
-        </p>
-        <Button asChild className="mt-6 h-10 bg-primary px-4 text-primary-foreground hover:brightness-105">
-          <a href={addToolUrl} target="_blank" rel="noopener noreferrer">
-            <Plus aria-hidden />
-            Open the submission form
-          </a>
-        </Button>
-      </section>
-    </div>
+    </FiltersProvider>
   );
 }

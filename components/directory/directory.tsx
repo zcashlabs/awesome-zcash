@@ -1,7 +1,7 @@
 "use client";
 
-import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef } from "react";
+import { useFilters } from "./filters-context";
 import { ListFilter, RotateCcw, Search } from "lucide-react";
 import { JUMP_EVENT, scrollToCategory } from "@/components/command-menu";
 import { ToolCard } from "@/components/tool-card";
@@ -22,8 +22,6 @@ import { cn } from "@/lib/utils";
 import {
   applyFilters,
   DEFAULT_FILTERS,
-  filtersFromParams,
-  filtersToSearch,
   haystack,
   isDefault,
   type Filters,
@@ -35,25 +33,11 @@ export interface DirectoryProps {
   categoryCounts: Record<Category, number>;
 }
 
-/** Reads filters from the URL. Must be rendered inside <Suspense>. */
-export function DirectoryFromUrl(props: DirectoryProps) {
-  const params = useSearchParams();
-  // Only the first value matters: afterwards the directory owns the state and writes the URL.
-  const [initial] = useState(() => filtersFromParams(params));
-  return <Directory {...props} initial={initial} syncUrl />;
-}
-
 const chipClass =
   "h-8 shrink-0 rounded-full border border-input bg-background px-3 text-sm font-medium hover:bg-muted data-[state=on]:border-transparent data-[state=on]:bg-primary data-[state=on]:text-primary-foreground aria-pressed:border-transparent aria-pressed:bg-primary aria-pressed:text-primary-foreground";
 
-export function Directory({
-  tools,
-  topTags,
-  categoryCounts,
-  initial = DEFAULT_FILTERS,
-  syncUrl = false,
-}: DirectoryProps & { initial?: Filters; syncUrl?: boolean }) {
-  const [filters, setFilters] = useState<Filters>(initial);
+export function Directory({ tools, topTags, categoryCounts }: DirectoryProps) {
+  const { filters, setFilters } = useFilters();
   const pendingJump = useRef<string | null>(null);
   const deferredQ = useDeferredValue(filters.q);
   const controlsRef = useRef<HTMLDivElement>(null);
@@ -72,15 +56,6 @@ export function Directory({
     [visible],
   );
 
-  // Keep the URL in sync so filtered views can be shared.
-  useEffect(() => {
-    if (!syncUrl) return;
-    const next = `${location.pathname}${filtersToSearch(filters)}${location.hash}`;
-    if (next !== `${location.pathname}${location.search}${location.hash}`) {
-      window.history.replaceState(null, "", next);
-    }
-  }, [filters, syncUrl]);
-
   // Expose the sticky controls height so anchor jumps land below them.
   useEffect(() => {
     const el = controlsRef.current;
@@ -91,7 +66,7 @@ export function Directory({
     const ro = new ResizeObserver(update);
     ro.observe(el);
     return () => ro.disconnect();
-  }, []);
+  }, [setFilters]);
 
   // "Jump to category" from the command palette when the section is filtered out.
   useEffect(() => {
@@ -101,12 +76,12 @@ export function Directory({
     };
     window.addEventListener(JUMP_EVENT, onJump);
     return () => window.removeEventListener(JUMP_EVENT, onJump);
-  }, []);
+  }, [setFilters]);
   useEffect(() => {
     if (pendingJump.current && scrollToCategory(pendingJump.current)) pendingJump.current = null;
   }, [groups]);
 
-  const update = useCallback((patch: Partial<Filters>) => setFilters((f) => ({ ...f, ...patch })), []);
+  const update = useCallback((patch: Partial<Filters>) => setFilters((f) => ({ ...f, ...patch })), [setFilters]);
   const toggleTag = (tag: string) =>
     setFilters((f) => ({
       ...f,
@@ -134,10 +109,11 @@ export function Directory({
   ];
 
   return (
-    <section id="directory" aria-labelledby="directory-heading" className="scroll-mt-16">
+    <section id="tools" aria-labelledby="directory-heading" className="mx-auto mt-20 max-w-7xl px-4 sm:px-6">
       <h2 id="directory-heading" className="sr-only">
         Directory
       </h2>
+      <div id="categories" />
       <div
         ref={controlsRef}
         className="sticky top-14 z-30 -mx-4 border-b bg-background/95 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/85 sm:-mx-6 sm:px-6"

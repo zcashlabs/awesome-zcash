@@ -1,0 +1,35 @@
+import {
+  ArrowLeftRight,
+  BarChart3,
+  BookOpen,
+  Bot,
+  CreditCard,
+  LayoutGrid,
+  Package,
+  Pickaxe,
+  Radio,
+  Search,
+  Server,
+  ShieldCheck,
+  Wallet,
+  Wrench,
+  type LucideIcon,
+} from "lucide-react";
+import type { Category } from "@/lib/constants";
+
+export const CATEGORY_ICON: Record<Category | "all", LucideIcon> = {
+  all: LayoutGrid,
+  wallets: Wallet,
+  nodes: Server,
+  "light-client-infra": Radio,
+  "sdks-libraries": Package,
+  "dev-tooling": Wrench,
+  "block-explorers": Search,
+  payments: CreditCard,
+  "swaps-bridges": ArrowLeftRight,
+  mining: Pickaxe,
+  "data-analytics": BarChart3,
+  "ai-agents": Bot,
+  "education-docs": BookOpen,
+  "privacy-research": ShieldCheck,
+};
