@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "validate": "tsx scripts/validate.ts",
+    "check-links": "tsx scripts/check-links.ts",
+    "test:a11y": "playwright test",
+    "lighthouse": "tsx scripts/lighthouse.ts"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

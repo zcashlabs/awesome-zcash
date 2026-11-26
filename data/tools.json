@@ -1,0 +1,4243 @@
+[
+  {
+    "id": "zodl",
+    "name": "Zodl",
+    "url": "https://zodl.com/",
+    "repo": "https://github.com/zodl-inc/zodl-ios",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "mobile",
+      "swaps",
+      "hardware-wallet-support",
+      "official"
+    ],
+    "description": "Self-custody, shielded-by-default Zcash wallet for iOS and Android, formerly Zashi, with cross-chain swaps and CrossPay.",
+    "maintainer": "ZODL (Zcash Open Development Lab)",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub lists it as NU7 compatible; iOS and Android repos pushed Nov 2026",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://z.cash/ecosystem/zodl-wallet/",
+      "https://github.com/zodl-inc/zodl-android"
+    ],
+    "verified": true,
+    "notes": "Android repo: https://github.com/zodl-inc/zodl-android",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zingo",
+    "name": "Zingo!",
+    "url": "https://www.zingolabs.org/",
+    "repo": "https://github.com/zingolabs/zingo-mobile",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "mobile",
+      "memos",
+      "nym"
+    ],
+    "description": "Shielded Zcash wallet for Android and iOS that uses memos for financial insight and supports Nym mixnet routing.",
+    "maintainer": "Zingo Labs",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible; repo pushed Nov 2026",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://z.cash/ecosystem/zingo/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zingo-pc",
+    "name": "Zingo PC",
+    "url": "https://github.com/zingolabs/zingo-pc",
+    "repo": "https://github.com/zingolabs/zingo-pc",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "desktop"
+    ],
+    "description": "Desktop version of the Zingo! wallet.",
+    "maintainer": "Zingo Labs",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "sources": [
+      "https://github.com/zingolabs/zingo-pc",
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zingo-cli",
+    "name": "zingo-cli",
+    "url": "https://github.com/zingolabs/zingolib",
+    "repo": "https://github.com/zingolabs/zingolib",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "cli",
+      "pepper-sync"
+    ],
+    "description": "Command-line Zcash light wallet built on zingolib.",
+    "maintainer": "Zingo Labs",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible; zingolib pushed Nov 2026",
+    "platforms": [
+      "cli",
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zkool",
+    "name": "Zkool",
+    "url": "https://hhanh00.github.io/zkool2/",
+    "repo": "https://github.com/hhanh00/zkool2",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "mobile",
+      "desktop",
+      "frost",
+      "multisig",
+      "nym"
+    ],
+    "description": "Shielded Zcash wallet for mobile and desktop with FROST multisig and encrypted backups; successor to YWallet.",
+    "maintainer": "Hanh Huynh Huu (hhanh00)",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible; repo pushed Nov 2026",
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "ywallet",
+    "name": "YWallet",
+    "url": "https://ywallet.app/",
+    "repo": "https://github.com/hhanh00/zwallet",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "legacy"
+    ],
+    "description": "Former Zcash and Ycash light wallet by hhanh00, replaced by Zkool.",
+    "maintainer": "Hanh Huynh Huu (hhanh00)",
+    "license": "MIT",
+    "status": "deprecated",
+    "status_evidence": "ZecHub: dropped Zcash support after the NU6.3 Ironwood upgrade (2026); successor is Zkool",
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "edge",
+    "name": "Edge",
+    "url": "https://edge.app/",
+    "repo": "https://github.com/EdgeApp/edge-react-gui",
+    "category": "wallets",
+    "tags": [
+      "multi-coin",
+      "mobile",
+      "auto-shielding"
+    ],
+    "description": "Multi-coin self-custody mobile wallet with shielded ZEC and automatic shielding.",
+    "maintainer": "Edge",
+    "license": "BSD-3-Clause",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://z.cash/ecosystem/edge-wallet/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "unstoppable",
+    "name": "Unstoppable Wallet",
+    "url": "https://unstoppable.money/",
+    "repo": "https://github.com/horizontalsystems/unstoppable-wallet-android",
+    "category": "wallets",
+    "tags": [
+      "multi-coin",
+      "mobile",
+      "shielded"
+    ],
+    "description": "Open-source multi-coin mobile wallet with shielded Zcash support.",
+    "maintainer": "Horizontal Systems",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://z.cash/ecosystem/unstoppable/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "cake",
+    "name": "Cake Wallet",
+    "url": "https://cakewallet.com/",
+    "repo": "https://github.com/cake-tech/cake_wallet",
+    "category": "wallets",
+    "tags": [
+      "multi-coin",
+      "privacy",
+      "mobile",
+      "desktop"
+    ],
+    "description": "Open-source multi-coin privacy wallet with shielded Zcash, address rotation and automatic shielding.",
+    "maintainer": "Cake Labs",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible",
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "vizor",
+    "name": "Vizor",
+    "url": "https://vizor.cash/",
+    "repo": "https://github.com/chainapsis/vizor-wallet",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "desktop",
+      "mobile",
+      "near-intents"
+    ],
+    "description": "Self-custodial, shielded-by-default Zcash wallet from the Keplr team with NEAR Intents swaps.",
+    "maintainer": "Chainapsis",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible; repo pushed Nov 2026",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux",
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://z.cash/ecosystem/vizor/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "noir",
+    "name": "Noir Wallet",
+    "url": "https://www.zknoir.com/",
+    "repo": "https://github.com/NoirWallet/noir-wallet",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "browser-extension",
+      "dapps",
+      "swaps"
+    ],
+    "description": "Self-custodial browser-extension and desktop wallet with shielded Zcash, dApp connections and swaps.",
+    "maintainer": "Noir",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible; repo pushed Nov 2026",
+    "platforms": [
+      "browser-extension",
+      "desktop"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://z.cash/ecosystem/noir-wallet/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zillions",
+    "name": "Zillions",
+    "url": "https://zillions.money/",
+    "repo": "https://github.com/anoma/zillions",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "browser-extension",
+      "keystone",
+      "payment-links"
+    ],
+    "description": "Minimal self-custodial browser wallet for ZEC with multiple accounts, payment links and Keystone support.",
+    "maintainer": "Anoma",
+    "license": "GPL-3.0",
+    "status": "active",
+    "status_evidence": "ZecHub spotlight Nov 2026; NU7 compatible; repo pushed Nov 2026",
+    "platforms": [
+      "browser-extension"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://x.com/ZecHub"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zucchini",
+    "name": "Zucchini Wallet",
+    "url": "https://zucchinifi.xyz/",
+    "repo": "https://github.com/zucchini-wallet/z-interface",
+    "category": "wallets",
+    "tags": [
+      "web",
+      "swaps",
+      "zns"
+    ],
+    "description": "Web wallet for Zcash with swaps, Zcash Names support and tipping on X.",
+    "maintainer": "Zucchini",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": "Linked repo z-interface last pushed 2025-12-04; the wallet itself is listed as NU7 compatible on ZecHub",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zafu",
+    "name": "Zafu Wallet",
+    "url": "https://zafu.pro/",
+    "repo": "https://github.com/rotkonetworks/zafu",
+    "category": "wallets",
+    "tags": [
+      "browser-extension",
+      "penumbra",
+      "frost",
+      "cold-signing",
+      "nym"
+    ],
+    "description": "Browser-extension wallet for Zcash and Penumbra with client-side proving, cold signing and FROST multisig.",
+    "maintainer": "Rotko Networks",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible; repo pushed Nov 2026",
+    "platforms": [
+      "browser-extension"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zecky",
+    "name": "Zecky",
+    "url": "https://zecky.app/",
+    "repo": "https://github.com/zecky-app",
+    "category": "wallets",
+    "tags": [
+      "mobile",
+      "desktop",
+      "tor",
+      "long-term-storage",
+      "beta"
+    ],
+    "description": "Beta Zcash wallet for long-term holding with optional layered locks, Tor and local node support.",
+    "maintainer": "Zecky",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub beta list: NU7 compatible",
+    "platforms": [
+      "ios",
+      "android",
+      "desktop"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "gem",
+    "name": "Gem Wallet",
+    "url": "https://gemwallet.com/zcash-wallet/",
+    "repo": "https://github.com/gemwalletcom/wallet",
+    "category": "wallets",
+    "tags": [
+      "multi-coin",
+      "mobile",
+      "transparent"
+    ],
+    "description": "Open-source multi-chain mobile wallet that can send, receive and swap transparent ZEC.",
+    "maintainer": "Gem",
+    "license": "GPL-3.0",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible, transparent pool only",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "vultisig",
+    "name": "Vultisig",
+    "url": "https://vultisig.com/",
+    "repo": "https://github.com/vultisig",
+    "category": "wallets",
+    "tags": [
+      "multi-coin",
+      "mpc",
+      "seedless",
+      "transparent"
+    ],
+    "description": "Seedless multi-device MPC vault app with transparent ZEC support.",
+    "maintainer": "Vultisig",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible, transparent pool only",
+    "platforms": [
+      "ios",
+      "android",
+      "desktop",
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://z.cash/ecosystem/vultisig/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "ssp",
+    "name": "SSP Wallet",
+    "url": "https://sspwallet.io/",
+    "repo": "https://github.com/RunOnFlux/ssp-wallet",
+    "category": "wallets",
+    "tags": [
+      "multi-coin",
+      "multisig",
+      "transparent"
+    ],
+    "description": "Two-key multisig multi-coin wallet from Flux with transparent ZEC support.",
+    "maintainer": "Flux (RunOnFlux)",
+    "license": "AGPL-3.0",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible, transparent pool only",
+    "platforms": [
+      "browser-extension",
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "brave",
+    "name": "Brave Wallet",
+    "url": "https://brave.com/wallet/",
+    "repo": "https://github.com/brave/brave-core",
+    "category": "wallets",
+    "tags": [
+      "browser",
+      "multi-coin"
+    ],
+    "description": "Wallet built into the Brave browser with Zcash support.",
+    "maintainer": "Brave Software",
+    "license": "MPL-2.0",
+    "status": "active",
+    "status_evidence": "ZecHub lists NU7 support as not ready",
+    "platforms": [
+      "browser"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": "NU7 support not ready per ZecHub",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "keystone",
+    "name": "Keystone",
+    "url": "https://keyst.one/zcash",
+    "repo": "https://github.com/KeystoneHQ/keystone3-firmware",
+    "category": "wallets",
+    "tags": [
+      "hardware",
+      "air-gapped",
+      "shielded"
+    ],
+    "description": "Open-source air-gapped hardware wallet with shielded ZEC signing through Zodl and other wallets.",
+    "maintainer": "Keystone",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible",
+    "platforms": [
+      "hardware"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://z.cash/ecosystem/keystone/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "ledger",
+    "name": "Ledger",
+    "url": "https://www.ledger.com/coin/wallet/zcash",
+    "repo": null,
+    "category": "wallets",
+    "tags": [
+      "hardware",
+      "closed-source"
+    ],
+    "description": "Hardware wallet with Zcash support, usable with Zodl for shielded ZEC.",
+    "maintainer": "Ledger",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible; Ledger support in Zodl announced Oct 2026 (ZecHub digest)",
+    "platforms": [
+      "hardware"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://x.com/ZecHub"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "trezor",
+    "name": "Trezor",
+    "url": "https://trezor.io/learn/supported-assets/other-cryptocurrencies/zcash-what-it-is-and-how-it-works-with-trezor",
+    "repo": "https://github.com/trezor/trezor-firmware",
+    "category": "wallets",
+    "tags": [
+      "hardware",
+      "transparent"
+    ],
+    "description": "Open-source hardware wallet with transparent ZEC support.",
+    "maintainer": "Trezor (SatoshiLabs)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub lists NU7 support as not ready",
+    "platforms": [
+      "hardware"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": "NU7 support not ready per ZecHub",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "leek",
+    "name": "Leek Wallet",
+    "url": "https://zcash.leekwallet.xyz/",
+    "repo": "https://github.com/0xOucan/leekwallet-zcash",
+    "category": "wallets",
+    "tags": [
+      "hardware",
+      "diy",
+      "offline-signing",
+      "beta"
+    ],
+    "description": "DIY hardware wallet for Zcash built from low-cost parts with offline signing.",
+    "maintainer": "Leek Wallet",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "ZecHub beta list; NU7 not verified",
+    "platforms": [
+      "hardware"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": false,
+    "notes": "NU7 not verified per ZecHub",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "pendrake",
+    "name": "Pendrake Watch",
+    "url": "https://pendrake.app/",
+    "repo": "https://github.com/auzum197/pendrake-watch",
+    "category": "wallets",
+    "tags": [
+      "watch-only",
+      "viewing-keys",
+      "desktop",
+      "beta"
+    ],
+    "description": "Watch-only desktop wallet that monitors shielded funds with viewing keys and cannot spend.",
+    "maintainer": "auzum197",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub beta list",
+    "platforms": [
+      "desktop"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "nozy",
+    "name": "Nozy Wallet",
+    "url": "https://www.nozywallet.com/",
+    "repo": "https://github.com/LEONINE-DAO/Nozy-wallet",
+    "category": "wallets",
+    "tags": [
+      "shielded",
+      "orchard",
+      "nym",
+      "i2p",
+      "beta"
+    ],
+    "description": "Beta shielded-only Zcash wallet built for zebrad and lightwalletd, with Nym and I2P support.",
+    "maintainer": "LEONINE DAO",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub beta list: NU7 compatible",
+    "platforms": [
+      "desktop",
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zapp",
+    "name": "Zapp (JustZappIt)",
+    "url": "https://www.justzappit.xyz/",
+    "repo": "https://github.com/ZLabcash/zapp",
+    "category": "wallets",
+    "tags": [
+      "messenger",
+      "mobile",
+      "off-ramp",
+      "beta"
+    ],
+    "description": "Beta messenger wallet that links ZEC chats to payments, including fiat off-ramps.",
+    "maintainer": "ZLab",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "ZecHub beta list: NU7 compatible",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zipher",
+    "name": "Zipher",
+    "url": "https://github.com/atmospherelabs-dev/zipher-app",
+    "repo": "https://github.com/atmospherelabs-dev/zipher-app",
+    "category": "wallets",
+    "tags": [
+      "mcp",
+      "cli",
+      "cipherpay",
+      "beta"
+    ],
+    "description": "Beta Zcash wallet with an MCP server for AI agents, a CLI and CipherPay integration.",
+    "maintainer": "Atmosphere Labs",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "ZecHub beta list; NU7 not ready",
+    "platforms": [
+      "mobile",
+      "desktop",
+      "cli"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": "NU7 not ready per ZecHub",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "metamask-snap",
+    "name": "WebZjs MetaMask Snap",
+    "url": "https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/",
+    "repo": "https://github.com/ZcashCommunityGrants/WebZjs",
+    "category": "wallets",
+    "tags": [
+      "metamask",
+      "web",
+      "snap"
+    ],
+    "description": "MetaMask Snap that adds a shielded Zcash wallet to MetaMask, built on WebZjs.",
+    "maintainer": "Zcash Community Grants / ChainSafe",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "ZecHub lists NU7 status as not verified",
+    "platforms": [
+      "browser-extension"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "moca",
+    "name": "Moca Wallet",
+    "url": "https://moca.app/",
+    "repo": null,
+    "category": "wallets",
+    "tags": [
+      "mpc",
+      "multi-coin",
+      "point-of-sale"
+    ],
+    "description": "Multichain MPC wallet with a Zcash point of sale, shielding and cross-chain swaps.",
+    "maintainer": "Moca",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem page",
+    "platforms": [
+      "mobile"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/moca-wallet/"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "cyze",
+    "name": "CYZE",
+    "url": "https://github.com/JustShieldMe/Cyze",
+    "repo": "https://github.com/JustShieldMe/Cyze",
+    "category": "wallets",
+    "tags": [
+      "frost",
+      "multisig",
+      "teams",
+      "orchard"
+    ],
+    "description": "Team wallet that uses FROST threshold signatures so groups can authorize shielded Orchard transactions together.",
+    "maintainer": "JustShieldMe",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Listed in ZecHub community projects",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "argos",
+    "name": "Argos",
+    "url": "https://argos.sovright.com/",
+    "repo": "https://github.com/sovright/argos",
+    "category": "wallets",
+    "tags": [
+      "recovery",
+      "zecwallet-lite",
+      "cli"
+    ],
+    "description": "Recovery tool for funds held in old ZecWallet Lite wallets that stopped working.",
+    "maintainer": "Sovright",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible; repo pushed Nov 2026",
+    "platforms": [
+      "desktop",
+      "cli"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets",
+      "https://github.com/sovright/argos"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zexcavator",
+    "name": "ZExCavator",
+    "url": "https://github.com/zingolabs/zexcavator",
+    "repo": "https://github.com/zingolabs/zexcavator",
+    "category": "wallets",
+    "tags": [
+      "recovery",
+      "cli"
+    ],
+    "description": "Wallet recovery tool from Zingo Labs for extracting keys from various Zcash wallet formats.",
+    "maintainer": "Zingo Labs",
+    "license": null,
+    "status": "maintenance",
+    "status_evidence": "Last push Oct 2025",
+    "platforms": [
+      "cli"
+    ],
+    "sources": [
+      "https://github.com/zingolabs/zexcavator"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zecwallet-lite",
+    "name": "Zecwallet Lite",
+    "url": "https://github.com/adityapk00/zecwallet-lite",
+    "repo": "https://github.com/adityapk00/zecwallet-lite",
+    "category": "wallets",
+    "tags": [
+      "legacy"
+    ],
+    "description": "Former z-address-first light wallet; the repository is archived and Argos exists to recover its funds.",
+    "maintainer": "Aditya Kulkarni",
+    "license": "MIT",
+    "status": "deprecated",
+    "status_evidence": "Repository archived; last push Feb 2023",
+    "platforms": [
+      "desktop"
+    ],
+    "sources": [
+      "https://github.com/adityapk00/zecwallet-lite"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "nighthawk",
+    "name": "Nighthawk Wallet (Zcash)",
+    "url": "https://nighthawkwallet.com/",
+    "repo": "https://github.com/nighthawk-apps/nighthawk-wallet-android",
+    "category": "wallets",
+    "tags": [
+      "legacy"
+    ],
+    "description": "Former Zcash mobile wallet; the old Android repo is archived and Nighthawk's current wallets target DarkFi.",
+    "maintainer": "Nighthawk Apps",
+    "license": "Apache-2.0",
+    "status": "deprecated",
+    "status_evidence": "Old Android repo archived ('No longer maintained'); new nighthawk-apps wallet repos describe DarkFi Testnet",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://github.com/nighthawk-apps/nighthawk-wallet-android",
+      "https://github.com/milimithrandir/awesome-zecfi"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "ezcash",
+    "name": "eZcash",
+    "url": "https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App",
+    "repo": null,
+    "category": "wallets",
+    "tags": [
+      "legacy"
+    ],
+    "description": "Former multiplatform Zcash wallet from Nerdbank.",
+    "maintainer": "Nerdbank",
+    "license": null,
+    "status": "deprecated",
+    "status_evidence": "ZecHub lists it under deprecated wallets",
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "sources": [
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zebra",
+    "name": "Zebra",
+    "url": "https://zebra.zfnd.org/",
+    "repo": "https://github.com/ZcashFoundation/zebra",
+    "category": "nodes",
+    "tags": [
+      "full-node",
+      "rust",
+      "consensus",
+      "recommended"
+    ],
+    "description": "Zcash Foundation's Rust full node and the recommended node after zcashd retirement; zebra.zfnd.org hosts the Zebra Book.",
+    "maintainer": "Zcash Foundation",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Release v7.1.0 on 2026-11-16 (GitHub releases)",
+    "platforms": [
+      "linux",
+      "macos",
+      "docker"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/zebra/",
+      "https://github.com/ZcashFoundation/zebra/releases",
+      "https://zechub.wiki/zcash-tech/full-nodes"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zakura",
+    "name": "Zakura",
+    "url": "https://zakura.com/",
+    "repo": "https://github.com/zakura-core/zakura",
+    "category": "nodes",
+    "tags": [
+      "full-node",
+      "rust",
+      "consensus"
+    ],
+    "description": "Consensus-compatible Rust full node for Zcash, a fork of Zebra built for scale.",
+    "maintainer": "Zakura / Valar Group",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Release v1.8.9 on 2026-11-16 (GitHub releases)",
+    "platforms": [
+      "linux",
+      "macos",
+      "docker"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/zakura/",
+      "https://zechub.wiki/zcash-tech/full-nodes"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcashd",
+    "name": "zcashd",
+    "url": "https://zcash.github.io/zcash/",
+    "repo": "https://github.com/zcash/zcash",
+    "category": "nodes",
+    "tags": [
+      "full-node",
+      "legacy",
+      "cpp"
+    ],
+    "description": "Original Zcash full node and wallet; it halted at block 3,417,100 and no longer follows the network.",
+    "maintainer": "Electric Coin Company (now Sovright)",
+    "license": null,
+    "status": "eol",
+    "status_evidence": "End of life: halted at block 3,417,100 on 2026-07-18 (zcashd end-of-life notice)",
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "sources": [
+      "https://zcash.github.io/zcash/user/end-of-life.html",
+      "https://z.cash/support/zcashd-deprecation/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zallet",
+    "name": "Zallet",
+    "url": "https://zcash.github.io/zallet/",
+    "repo": "https://github.com/zcash/zallet",
+    "category": "nodes",
+    "tags": [
+      "wallet",
+      "rpc",
+      "zcashd-replacement",
+      "beta"
+    ],
+    "description": "Rust RPC wallet that replaces the zcashd embedded wallet and runs against a Zebra node.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Release v0.1.0-beta.4 on 2026-11-02",
+    "platforms": [
+      "linux",
+      "macos",
+      "cli"
+    ],
+    "sources": [
+      "https://zcash.github.io/zallet/",
+      "https://zechub.wiki/developers",
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zecd",
+    "name": "zecd",
+    "url": "https://zecd.org/",
+    "repo": "https://github.com/zecrocks/zecd",
+    "category": "nodes",
+    "tags": [
+      "wallet-server",
+      "rpc",
+      "bitcoin-core-rpc"
+    ],
+    "description": "Shielded-first Zcash wallet server built on librustzcash with a Bitcoin Core-style JSON-RPC interface.",
+    "maintainer": "Zec.rocks",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible; repo pushed Nov 2026",
+    "platforms": [
+      "linux",
+      "macos",
+      "cli"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/zecd/",
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zebra-launcher",
+    "name": "Zebra Launcher",
+    "url": "https://github.com/ZcashFoundation/zebra-launcher",
+    "repo": "https://github.com/ZcashFoundation/zebra-launcher",
+    "category": "nodes",
+    "tags": [
+      "gui",
+      "installer",
+      "tauri"
+    ],
+    "description": "Tauri desktop app that gives Zebra a GUI and a multi-platform installer.",
+    "maintainer": "Zcash Foundation",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "sources": [
+      "https://github.com/ZcashFoundation/zebra-launcher"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zovereign",
+    "name": "Zovereign",
+    "url": "https://github.com/zcashlabs/zovereign",
+    "repo": "https://github.com/zcashlabs/zovereign",
+    "category": "nodes",
+    "tags": [
+      "self-hosting",
+      "infra"
+    ],
+    "description": "Zcash Labs project for setting up self-hosted Zcash infrastructure quickly.",
+    "maintainer": "Zcash Labs",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "linux"
+    ],
+    "sources": [
+      "https://github.com/zcashlabs/zovereign"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-stack",
+    "name": "Zcash Stack Helm Chart",
+    "url": "https://github.com/zodl-inc/zcash-stack",
+    "repo": "https://github.com/zodl-inc/zcash-stack",
+    "category": "nodes",
+    "tags": [
+      "kubernetes",
+      "helm",
+      "infra"
+    ],
+    "description": "Helm chart for deploying a Zcash node stack on Kubernetes.",
+    "maintainer": "ZODL",
+    "license": "MIT",
+    "status": "maintenance",
+    "status_evidence": "Last push Mar 2025",
+    "platforms": [
+      "kubernetes"
+    ],
+    "sources": [
+      "https://github.com/zodl-inc/zcash-stack"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zeeder",
+    "name": "zeeder",
+    "url": "https://github.com/ZcashFoundation/zeeder",
+    "repo": "https://github.com/ZcashFoundation/zeeder",
+    "category": "nodes",
+    "tags": [
+      "dns-seeder",
+      "rust",
+      "p2p"
+    ],
+    "description": "Native Rust DNS seeder for the Zcash peer-to-peer network.",
+    "maintainer": "Zcash Foundation",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "linux"
+    ],
+    "sources": [
+      "https://github.com/ZcashFoundation/zeeder"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "lightwalletd",
+    "name": "lightwalletd",
+    "url": "https://zcash.readthedocs.io/en/latest/lightwalletd/index.html",
+    "repo": "https://github.com/zcash/lightwalletd",
+    "category": "light-client-infra",
+    "tags": [
+      "grpc",
+      "go",
+      "light-client",
+      "indexer"
+    ],
+    "description": "Go service that serves compact blocks to Zcash light wallets over gRPC.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Release v0.6.3 on 2026-11-25",
+    "platforms": [
+      "linux",
+      "docker"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers",
+      "https://github.com/zcash/lightwalletd"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zaino",
+    "name": "Zaino",
+    "url": "https://github.com/zingolabs/zaino",
+    "repo": "https://github.com/zingolabs/zaino",
+    "category": "light-client-infra",
+    "tags": [
+      "indexer",
+      "rust",
+      "light-client"
+    ],
+    "description": "Rust indexer for the Zcash blockchain that serves light clients and node RPC.",
+    "maintainer": "Zingo Labs",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Release 0.10.1 on 2026-09-29; repo pushed Nov 2026",
+    "platforms": [
+      "linux"
+    ],
+    "sources": [
+      "https://github.com/zingolabs/zaino",
+      "https://zechub.wiki/zcash-tech/full-nodes"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zinder",
+    "name": "Zinder",
+    "url": "https://github.com/ZcashFoundation/zinder",
+    "repo": "https://github.com/ZcashFoundation/zinder",
+    "category": "light-client-infra",
+    "tags": [
+      "indexer",
+      "rust",
+      "grpc",
+      "alpha"
+    ],
+    "description": "Alpha Rust indexer that reads from Zebra and serves wallets over a WalletQuery gRPC API and a lightwalletd-compatible mode.",
+    "maintainer": "Zcash Foundation",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026; ZecHub calls it alpha-stage",
+    "platforms": [
+      "linux"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "ztreamer",
+    "name": "Ztreamer",
+    "url": "https://github.com/zcashlabs/ztreamer",
+    "repo": "https://github.com/zcashlabs/ztreamer",
+    "category": "light-client-infra",
+    "tags": [
+      "indexer",
+      "grpc",
+      "zakura"
+    ],
+    "description": "Optimized Zcash indexer and lightwallet gRPC server that runs node, indexer and wallet server in one process on an embedded Zakura node.",
+    "maintainer": "Zcash Labs",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "linux"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects",
+      "https://github.com/zcashlabs/ztreamer"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "lightwallet-protocol",
+    "name": "Lightwallet Protocol",
+    "url": "https://github.com/zcash/lightwallet-protocol",
+    "repo": "https://github.com/zcash/lightwallet-protocol",
+    "category": "light-client-infra",
+    "tags": [
+      "grpc",
+      "protobuf",
+      "spec"
+    ],
+    "description": "Canonical gRPC and protobuf definitions for the Zcash light wallet interface.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Oct 2026",
+    "platforms": [
+      "any"
+    ],
+    "sources": [
+      "https://github.com/zcash/lightwallet-protocol"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zec-rocks",
+    "name": "zec.rocks",
+    "url": "https://zec.rocks/",
+    "repo": null,
+    "category": "light-client-infra",
+    "tags": [
+      "public-endpoints",
+      "lightwalletd",
+      "hosting"
+    ],
+    "description": "Public lightwalletd endpoints for Zcash light wallets, served from a global edge network.",
+    "maintainer": "Zec.rocks",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem page",
+    "platforms": [
+      "hosted"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/zec-rocks/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zecping",
+    "name": "zecping",
+    "url": "https://github.com/zecrocks/zecping",
+    "repo": "https://github.com/zecrocks/zecping",
+    "category": "light-client-infra",
+    "tags": [
+      "monitoring",
+      "grpc",
+      "lightwalletd"
+    ],
+    "description": "Tool that checks gRPC response times of Zcash lightwalletd servers.",
+    "maintainer": "Zec.rocks",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Jul 2026",
+    "platforms": [
+      "cli"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zodl-ohttp",
+    "name": "ZODL OHTTP",
+    "url": "https://github.com/zodl-inc/zodl-ohttp",
+    "repo": "https://github.com/zodl-inc/zodl-ohttp",
+    "category": "light-client-infra",
+    "tags": [
+      "ohttp",
+      "network-privacy",
+      "relay"
+    ],
+    "description": "Oblivious HTTP (RFC 9458) gateway, relay simulator and client library for Zcash light wallets.",
+    "maintainer": "ZODL",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026; Zodl rolled out OHTTP to users Nov 2026",
+    "platforms": [
+      "linux"
+    ],
+    "sources": [
+      "https://github.com/zodl-inc/zodl-ohttp",
+      "https://x.com/ZecHub"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "librustzcash",
+    "name": "librustzcash",
+    "url": "https://zcash.readthedocs.io/en/latest/rtd_pages/librustzcash_arch.html",
+    "repo": "https://github.com/zcash/librustzcash",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "crates",
+      "zcash-client-backend",
+      "zcash-primitives",
+      "official"
+    ],
+    "description": "Core Rust crates for Zcash protocol data, keys, transactions and light-client wallets, including zcash_client_backend and zcash_primitives.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "android-sdk",
+    "name": "Zcash Android Wallet SDK",
+    "url": "https://github.com/zcash/zcash-android-wallet-sdk",
+    "repo": "https://github.com/zcash/zcash-android-wallet-sdk",
+    "category": "sdks-libraries",
+    "tags": [
+      "android",
+      "kotlin",
+      "light-client",
+      "official"
+    ],
+    "description": "Native Android SDK for building Zcash light-client wallets with shielded sends and receives.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "android"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": "ZODL also maintains https://github.com/zodl-inc/zodl-android-wallet-sdk",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "swift-sdk",
+    "name": "Zcash Swift Wallet SDK",
+    "url": "https://github.com/zcash/zcash-swift-wallet-sdk",
+    "repo": "https://github.com/zcash/zcash-swift-wallet-sdk",
+    "category": "sdks-libraries",
+    "tags": [
+      "ios",
+      "swift",
+      "light-client",
+      "official"
+    ],
+    "description": "iOS light-client framework for adding Zcash wallet functions to Swift apps.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Oct 2026",
+    "platforms": [
+      "ios",
+      "macos"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": "ZODL also maintains https://github.com/zodl-inc/zodl-swift-wallet-sdk",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcashjs",
+    "name": "zcashjs",
+    "url": "https://zcashlabs.github.io/zcashjs/",
+    "repo": "https://github.com/zcashlabs/zcashjs",
+    "category": "sdks-libraries",
+    "tags": [
+      "typescript",
+      "javascript",
+      "web",
+      "node",
+      "experimental"
+    ],
+    "description": "Experimental TypeScript SDK for Zcash apps on web, server and mobile, with light clients, local wallets, scanning and signing.",
+    "maintainer": "Zcash Labs",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Release v0.1.3 on 2026-11-25",
+    "platforms": [
+      "web",
+      "node",
+      "react-native"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers",
+      "https://github.com/zcashlabs/zcashjs"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "webzjs",
+    "name": "WebZjs",
+    "url": "https://github.com/ChainSafe/WebZjs",
+    "repo": "https://github.com/ChainSafe/WebZjs",
+    "category": "sdks-libraries",
+    "tags": [
+      "javascript",
+      "typescript",
+      "wasm",
+      "web"
+    ],
+    "description": "JavaScript and TypeScript library for Zcash web apps using WebAssembly.",
+    "maintainer": "ChainSafe / Zcash Community Grants",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "ZCG fork pushed Sep 2026; ChainSafe repo pushed Apr 2026",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers",
+      "https://zechub.wiki/wallets"
+    ],
+    "verified": true,
+    "notes": "ZCG-maintained copy: https://github.com/ZcashCommunityGrants/WebZjs",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zingolib",
+    "name": "zingolib",
+    "url": "https://github.com/zingolabs/zingolib",
+    "repo": "https://github.com/zingolabs/zingolib",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "light-client",
+      "api"
+    ],
+    "description": "Rust API and test app that exposes Zcash light-client functions for apps.",
+    "maintainer": "Zingo Labs",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zakura-common",
+    "name": "Zakura Common",
+    "url": "https://github.com/zakura-core/common",
+    "repo": "https://github.com/zakura-core/common",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "cryptography",
+      "proving"
+    ],
+    "description": "Zakura's open-source Zcash cryptography libraries aimed at shorter shielded transaction times.",
+    "maintainer": "Zakura",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026; release reported Aug 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/zakura-core/common",
+      "https://x.com/BSCNews"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zakura-wallet-libraries",
+    "name": "Zakura Wallet Libraries",
+    "url": "https://github.com/zakura-core/wallet-libraries",
+    "repo": "https://github.com/zakura-core/wallet-libraries",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "wallet",
+      "librustzcash-fork"
+    ],
+    "description": "Wallet-layer librustzcash crates forked onto the Zakura crypto stack.",
+    "maintainer": "Zakura",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/zakura-core/wallet-libraries"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "orchard",
+    "name": "orchard",
+    "url": "https://github.com/zcash/orchard",
+    "repo": "https://github.com/zcash/orchard",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "orchard",
+      "cryptography"
+    ],
+    "description": "Rust implementation of the Zcash Orchard shielded protocol.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/zcash/orchard"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "sapling-crypto",
+    "name": "sapling-crypto",
+    "url": "https://github.com/zcash/sapling-crypto",
+    "repo": "https://github.com/zcash/sapling-crypto",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "sapling",
+      "cryptography"
+    ],
+    "description": "Rust implementation of Zcash Sapling cryptography.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/zcash/sapling-crypto"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "halo2",
+    "name": "halo2",
+    "url": "https://zcash.github.io/halo2/",
+    "repo": "https://github.com/zcash/halo2",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "zk-proofs",
+      "halo2"
+    ],
+    "description": "Rust implementation of the Halo 2 zero-knowledge proving system used by Orchard.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/zcash/halo2"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "frost",
+    "name": "FROST",
+    "url": "https://frost.zfnd.org/",
+    "repo": "https://github.com/ZcashFoundation/frost",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "threshold-signatures",
+      "multisig"
+    ],
+    "description": "Rust implementation of FROST threshold Schnorr signatures, used for Zcash multisig.",
+    "maintainer": "Zcash Foundation",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Oct 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/ZcashFoundation/frost"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "frost-tools",
+    "name": "FROST Tools",
+    "url": "https://github.com/ZcashFoundation/frost-tools",
+    "repo": "https://github.com/ZcashFoundation/frost-tools",
+    "category": "sdks-libraries",
+    "tags": [
+      "frost",
+      "cli",
+      "multisig"
+    ],
+    "description": "frostd coordination server and frost-client CLI for running FROST signing ceremonies.",
+    "maintainer": "Zcash Foundation",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "cli",
+      "linux",
+      "macos"
+    ],
+    "sources": [
+      "https://github.com/ZcashFoundation/frost-tools"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-script",
+    "name": "zcash_script",
+    "url": "https://github.com/ZcashFoundation/zcash_script",
+    "repo": "https://github.com/ZcashFoundation/zcash_script",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "script",
+      "consensus"
+    ],
+    "description": "Rust implementation and bindings for Zcash transparent script verification.",
+    "maintainer": "Zcash Foundation",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/ZcashFoundation/zcash_script"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "pczt-ledger",
+    "name": "pczt-ledger",
+    "url": "https://github.com/zodl-inc/pczt-ledger",
+    "repo": "https://github.com/zodl-inc/pczt-ledger",
+    "category": "sdks-libraries",
+    "tags": [
+      "rust",
+      "pczt",
+      "ledger",
+      "hardware"
+    ],
+    "description": "Rust engine for signing Zcash PCZTs (ZIP 374) with Ledger hardware wallets.",
+    "maintainer": "ZODL",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/zodl-inc/pczt-ledger"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "slipstream",
+    "name": "Slipstream",
+    "url": "https://github.com/zodl-inc/slipstream",
+    "repo": "https://github.com/zodl-inc/slipstream",
+    "category": "sdks-libraries",
+    "tags": [
+      "light-client",
+      "sync",
+      "rust"
+    ],
+    "description": "Light-client sync engine for Zcash wallets from ZODL.",
+    "maintainer": "ZODL",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/zodl-inc/slipstream"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zewif",
+    "name": "ZeWIF",
+    "url": "https://github.com/zcash/zewif",
+    "repo": "https://github.com/zcash/zewif",
+    "category": "sdks-libraries",
+    "tags": [
+      "wallet-migration",
+      "format"
+    ],
+    "description": "Zcash Wallet Interchange Format for moving wallet data between implementations, with a zcashd exporter.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "zewif pushed Sep 2026; zewif-zcashd pushed Nov 2026",
+    "platforms": [
+      "rust"
+    ],
+    "sources": [
+      "https://github.com/zcash/zewif",
+      "https://github.com/zcash/zewif-zcashd"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "noir-sdk",
+    "name": "Noir Wallet SDK",
+    "url": "https://github.com/NoirWallet/noir-wallet-sdk",
+    "repo": "https://github.com/NoirWallet/noir-wallet-sdk",
+    "category": "sdks-libraries",
+    "tags": [
+      "typescript",
+      "dapps",
+      "browser-extension"
+    ],
+    "description": "TypeScript SDK and example dApp for connecting apps to the Noir Wallet browser extension.",
+    "maintainer": "Noir",
+    "license": "MIT",
+    "status": "deprecated",
+    "status_evidence": "Repository archived on GitHub (last push 2026-10-26)",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zaddr-wasm-parser",
+    "name": "zaddr-wasm-parser",
+    "url": "https://github.com/ruzcash/zaddr-wasm-parser",
+    "repo": "https://github.com/ruzcash/zaddr-wasm-parser",
+    "category": "sdks-libraries",
+    "tags": [
+      "wasm",
+      "addresses",
+      "unified-addresses"
+    ],
+    "description": "WebAssembly utility that parses, validates and classifies Zcash addresses, including Unified Addresses.",
+    "maintainer": "ruzcash",
+    "license": "Apache-2.0",
+    "status": "maintenance",
+    "status_evidence": "Last push 2025-05-09",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "go-zcashblob",
+    "name": "go-zcashblob",
+    "url": "https://github.com/ruzcash/go-zcashblob",
+    "repo": "https://github.com/ruzcash/go-zcashblob",
+    "category": "sdks-libraries",
+    "tags": [
+      "go",
+      "transactions"
+    ],
+    "description": "Dependency-free Go library for parsing, serializing and hashing Zcash v5 transaction blobs.",
+    "maintainer": "ruzcash",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Oct 2026",
+    "platforms": [
+      "go"
+    ],
+    "sources": [
+      "https://github.com/ruzcash/go-zcashblob"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-go",
+    "name": "zcash-go",
+    "url": "https://github.com/heliaxdev/zcash-go",
+    "repo": "https://github.com/heliaxdev/zcash-go",
+    "category": "sdks-libraries",
+    "tags": [
+      "go"
+    ],
+    "description": "Zcash library for Go from Heliax.",
+    "maintainer": "Heliax",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "go"
+    ],
+    "sources": [
+      "https://github.com/heliaxdev/zcash-go"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-dart",
+    "name": "zcash_dart",
+    "url": "https://github.com/mrtnetwork/zcash_dart",
+    "repo": "https://github.com/mrtnetwork/zcash_dart",
+    "category": "sdks-libraries",
+    "tags": [
+      "dart",
+      "flutter",
+      "transactions"
+    ],
+    "description": "Dart package that implements Zcash cryptography and transaction building.",
+    "maintainer": "mrtnetwork",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "dart",
+      "flutter"
+    ],
+    "sources": [
+      "https://github.com/mrtnetwork/zcash_dart"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zec-wallet-flutter",
+    "name": "zec-wallet (Flutter SDK)",
+    "url": "https://github.com/alvorado-lab/zec-wallet",
+    "repo": "https://github.com/alvorado-lab/zec-wallet",
+    "category": "sdks-libraries",
+    "tags": [
+      "flutter",
+      "dart",
+      "rust",
+      "shielded"
+    ],
+    "description": "Shielded Zcash wallet SDK for Flutter with a Rust core that keeps keys out of Dart.",
+    "maintainer": "alvorado-lab",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026; release posted on X Oct 2026",
+    "platforms": [
+      "flutter",
+      "ios",
+      "android"
+    ],
+    "sources": [
+      "https://github.com/alvorado-lab/zec-wallet",
+      "https://x.com/PorterNovaX"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "ths",
+    "name": "Thus Spoke Zakura",
+    "url": "https://github.com/zcashlabs/thus-spoke-zakura",
+    "repo": "https://github.com/zcashlabs/thus-spoke-zakura",
+    "category": "dev-tooling",
+    "tags": [
+      "local-testnet",
+      "regtest",
+      "cli",
+      "dev-environment"
+    ],
+    "description": "Local Zcash dev environment (ths) that runs a regtest Zakura network natively by default, with Docker as an option.",
+    "maintainer": "Zcash Labs",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Release v0.5.0 on 2026-11-25",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "sources": [
+      "https://github.com/zcashlabs/thus-spoke-zakura"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-devtool",
+    "name": "zcash-devtool",
+    "url": "https://github.com/zcash/zcash-devtool",
+    "repo": "https://github.com/zcash/zcash-devtool",
+    "category": "dev-tooling",
+    "tags": [
+      "cli",
+      "prototyping",
+      "wallet"
+    ],
+    "description": "CLI for developers prototyping Zcash wallet functions; not production-ready.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "cli"
+    ],
+    "sources": [
+      "https://zechub.wiki/guides/zcash-devtool"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zecdev",
+    "name": "ZecDev Toolkit",
+    "url": "https://github.com/zecdev",
+    "repo": "https://github.com/zecdev",
+    "category": "dev-tooling",
+    "tags": [
+      "regtest",
+      "ci",
+      "github-actions",
+      "faucet"
+    ],
+    "description": "Linux-first toolkit that starts a Zebra regtest network with a faucet and lightwalletd or Zaino, plus GitHub Actions for shielded end-to-end tests.",
+    "maintainer": "ZecDev (Developer Relations grant)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub developer resources",
+    "platforms": [
+      "linux",
+      "ci"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": false,
+    "notes": "zecdev.github.io redirected to zecdev.org, which returned HTTP 500 on 2026-11-26",
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "ziggurat",
+    "name": "Ziggurat",
+    "url": "https://github.com/equilibriumco/ziggurat-zcash",
+    "repo": "https://github.com/equilibriumco/ziggurat-zcash",
+    "category": "dev-tooling",
+    "tags": [
+      "network-testing",
+      "crawler"
+    ],
+    "description": "Network stability test suite and crawler for Zcash node implementations.",
+    "maintainer": "Equilibrium",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "linux"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "integration-tests",
+    "name": "Zcash Integration Tests",
+    "url": "https://github.com/zcash/integration-tests",
+    "repo": "https://github.com/zcash/integration-tests",
+    "category": "dev-tooling",
+    "tags": [
+      "testing",
+      "ci"
+    ],
+    "description": "Integration test suite for the Zcash ecosystem.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "linux"
+    ],
+    "sources": [
+      "https://github.com/zcash/integration-tests"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "test-vectors",
+    "name": "Zcash Test Vectors",
+    "url": "https://github.com/zcash/zcash-test-vectors",
+    "repo": "https://github.com/zcash/zcash-test-vectors",
+    "category": "dev-tooling",
+    "tags": [
+      "testing",
+      "spec"
+    ],
+    "description": "Test vectors for Zcash protocol components.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Jul 2026",
+    "platforms": [
+      "any"
+    ],
+    "sources": [
+      "https://github.com/zcash/zcash-test-vectors"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zt",
+    "name": "zt",
+    "url": "https://github.com/ZcashFoundation/zt",
+    "repo": "https://github.com/ZcashFoundation/zt",
+    "category": "dev-tooling",
+    "tags": [
+      "ci",
+      "zebra"
+    ],
+    "description": "Runs Zebra's CI gate locally so contributors can check a PR before pushing.",
+    "maintainer": "Zcash Foundation",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Sep 2026",
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "sources": [
+      "https://github.com/ZcashFoundation/zt"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "walletsync-bench",
+    "name": "zcash-walletsync-bench",
+    "url": "https://github.com/zcashlabs/zcash-walletsync-bench",
+    "repo": "https://github.com/zcashlabs/zcash-walletsync-bench",
+    "category": "dev-tooling",
+    "tags": [
+      "benchmark",
+      "light-client"
+    ],
+    "description": "Benchmark that replays real wallet sync traffic against Zcash light-wallet servers.",
+    "maintainer": "Zcash Labs",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "linux"
+    ],
+    "sources": [
+      "https://github.com/zcashlabs/zcash-walletsync-bench"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "fauzec",
+    "name": "FauZEC Testnet Faucet",
+    "url": "https://fauzec.com/",
+    "repo": null,
+    "category": "dev-tooling",
+    "tags": [
+      "faucet",
+      "testnet"
+    ],
+    "description": "Faucet that sends free testnet ZEC (TAZ) for development.",
+    "maintainer": "Community",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub faucets page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/faucets"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcashexplorer",
+    "name": "Zcash Block Explorer",
+    "url": "https://mainnet.zcashexplorer.app/",
+    "repo": "https://github.com/nighthawk-apps/zcash-explorer",
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "viewing-keys",
+      "open-source"
+    ],
+    "description": "Open-source Zcash explorer from Nighthawk with mempool, viewing-key tools, payment disclosure checks and transaction broadcast.",
+    "maintainer": "Nighthawk Apps",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "Site listed as live on ZecHub explorers page; repo last pushed Jul 2024",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers",
+      "https://z.cash/ecosystem/zec-block-explorer/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zecblock",
+    "name": "ZecBlock",
+    "url": "https://zecblock.com/",
+    "repo": null,
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "analytics",
+      "api",
+      "pir",
+      "testnet"
+    ],
+    "description": "Open-source Zcash explorer and privacy analytics site, formerly CipherScan, with shielded pool data and a public API.",
+    "maintainer": "ZecBlock",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub: its API powers ZecHub dashboard metrics; PIR explorer launched Nov 2026",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers",
+      "https://z.cash/ecosystem/zecblock/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "shieldedscan",
+    "name": "ShieldedScan",
+    "url": "https://shieldedscan.xyz/",
+    "repo": "https://github.com/BitFalco21/shieldedscan",
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "analytics",
+      "mcp",
+      "api",
+      "ai-agent"
+    ],
+    "description": "Privacy-first Zcash explorer with shielded supply, cross-chain swap tracking, a keyless API, an MCP server and the Zeno AI assistant.",
+    "maintainer": "BitFalco21",
+    "license": "AGPL-3.0",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers",
+      "https://github.com/BitFalco21/shieldedscan"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "3xpl",
+    "name": "3xpl",
+    "url": "https://3xpl.com/zcash",
+    "repo": null,
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "multi-chain",
+      "api",
+      "data-dumps"
+    ],
+    "description": "Multi-chain explorer with a Zcash section, JSON and WebSocket APIs and downloadable data dumps.",
+    "maintainer": "3xpl",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub explorers page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "blockchair",
+    "name": "Blockchair",
+    "url": "https://blockchair.com/zcash",
+    "repo": null,
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "multi-chain",
+      "api"
+    ],
+    "description": "Multi-chain blockchain explorer and data API with Zcash support.",
+    "maintainer": "Blockchair",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/blockchair/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "sochain",
+    "name": "SoChain",
+    "url": "https://sochain.com/zec",
+    "repo": null,
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "multi-chain",
+      "api",
+      "mcp"
+    ],
+    "description": "Explorer for Zcash alongside Bitcoin, Litecoin and Dogecoin with a REST API and a hosted MCP server.",
+    "maintainer": "Block.io",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub explorers page; MCP repo pushed Nov 2026",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers",
+      "https://github.com/BlockIo/sochain-mcp"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcashinfo",
+    "name": "Zcash Info",
+    "url": "https://zcashinfo.com/",
+    "repo": null,
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "mining",
+      "stats"
+    ],
+    "description": "Zcash explorer from the Foundry mining pool with network statistics and value pool data.",
+    "maintainer": "Foundry",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub: its API powers ZecHub mining charts",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers",
+      "https://z.cash/ecosystem/zcash-info/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zec-os",
+    "name": "ZEC-OS",
+    "url": "https://www.zec-os.com/",
+    "repo": null,
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "ua-decoder",
+      "mining"
+    ],
+    "description": "Browser-desktop style Zcash explorer with a Unified Address decoder, memo viewing and mining pool attribution.",
+    "maintainer": "ZEC-OS",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub explorers page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zeczcash",
+    "name": "ZecZcash Explorer",
+    "url": "https://zeczcash.com/explorer",
+    "repo": null,
+    "category": "block-explorers",
+    "tags": [
+      "explorer"
+    ],
+    "description": "Free mainnet Zcash explorer that explains what each lookup shows publicly and what stays private.",
+    "maintainer": "ZecZcash",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub explorers page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "blockexplorer-one",
+    "name": "BlockExplorer.one",
+    "url": "https://blockexplorer.one/zcash/mainnet",
+    "repo": null,
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "multi-chain",
+      "api"
+    ],
+    "description": "Multi-chain explorer covering Zcash mainnet and testnet with fee estimates and APIs.",
+    "maintainer": "BlockExplorer.one",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub explorers page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zexplorer",
+    "name": "Zexplorer",
+    "url": "https://zexplorer.app/testnet/",
+    "repo": null,
+    "category": "block-explorers",
+    "tags": [
+      "explorer",
+      "testnet",
+      "zinder",
+      "in-development"
+    ],
+    "description": "Zcash explorer and public API built on Zinder; testnet works, mainnet is still in development.",
+    "maintainer": "Zexplorer",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub: in development, mainnet not reliable yet",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "cipherpay",
+    "name": "CipherPay",
+    "url": "https://www.cipherpay.app/",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "merchant",
+      "non-custodial",
+      "shielded",
+      "point-of-sale"
+    ],
+    "description": "Non-custodial Zcash payment processor where merchants receive ZEC directly to shielded addresses.",
+    "maintainer": "CipherPay",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub payment processors page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/payment-processors",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "btcpay-zcash",
+    "name": "BTCPay Server Zcash Plugin",
+    "url": "https://github.com/btcpay-zcash/btcpayserver-zcash-plugin",
+    "repo": "https://github.com/btcpay-zcash/btcpayserver-zcash-plugin",
+    "category": "payments",
+    "tags": [
+      "merchant",
+      "self-hosted",
+      "btcpay",
+      "shielded"
+    ],
+    "description": "Plugin that lets self-hosted BTCPay Server accept shielded Zcash payments.",
+    "maintainer": "btcpay-zcash",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "self-hosted"
+    ],
+    "sources": [
+      "https://zechub.wiki/payment-processors"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-payment-service",
+    "name": "Zcash Payment Service",
+    "url": "https://nerdcash.github.io/zcash-payment-service/",
+    "repo": "https://github.com/nerdcash/zcash-payment-service",
+    "category": "payments",
+    "tags": [
+      "merchant",
+      "self-hosted",
+      "docker",
+      "rust"
+    ],
+    "description": "Free self-hosted Zcash payment processor for online merchants, run as a Docker container or a Rust crate.",
+    "maintainer": "Nerdbank (Andrew Arnott)",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "self-hosted",
+      "docker"
+    ],
+    "sources": [
+      "https://zechub.wiki/payment-processors"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zgo",
+    "name": "ZGo",
+    "url": "https://zgo.cash/",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "merchant",
+      "point-of-sale",
+      "shielded"
+    ],
+    "description": "Browser-based Zcash point-of-sale for merchants, with integrations for business apps.",
+    "maintainer": "Vergara Technologies",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub payment processors page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/payment-processors",
+      "https://z.cash/ecosystem/zgo/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "flexa",
+    "name": "Flexa",
+    "url": "https://flexa.co/",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "retail",
+      "spend"
+    ],
+    "description": "Payments network that lets customers spend ZEC at retail locations from a self-custody wallet such as Zodl.",
+    "maintainer": "Flexa",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub payment processors page",
+    "platforms": [
+      "mobile"
+    ],
+    "sources": [
+      "https://zechub.wiki/payment-processors",
+      "https://z.cash/ecosystem/flexa/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "nowpayments",
+    "name": "NOWPayments",
+    "url": "https://nowpayments.io/supported-coins/zcash-payments",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "merchant",
+      "custodial",
+      "transparent"
+    ],
+    "description": "Crypto payment gateway that lets merchants accept transparent ZEC payments and donations.",
+    "maintainer": "NOWPayments",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub: transparent only",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/payment-processors"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "free2z",
+    "name": "Free2Z",
+    "url": "https://free2z.cash/",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "creators",
+      "donations",
+      "tipping"
+    ],
+    "description": "Platform for anonymous content creation and private Zcash donations to creators.",
+    "maintainer": "Free2Z",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub community projects and z.cash ecosystem",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects",
+      "https://z.cash/ecosystem/free2z/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "tipz",
+    "name": "TIPZ",
+    "url": "https://tipz.cash/",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "tipping",
+      "shielded",
+      "near-intents"
+    ],
+    "description": "Non-custodial tipping platform where tips arrive as shielded ZEC, with cross-chain on-ramps via NEAR Intents.",
+    "maintainer": "TIPZ",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed in ZecHub community projects",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcashnames",
+    "name": "Zcash Names",
+    "url": "https://www.zcashnames.com/",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "naming",
+      "identity",
+      "unified-addresses",
+      "beta"
+    ],
+    "description": "Human-readable names such as alice.zec that resolve to Zcash Unified Addresses, with an SDK for wallets.",
+    "maintainer": "Zcash Names",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Beta with live name explorer per @ZcashNames on X (Sep 2026)",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects",
+      "https://x.com/ZcashNames"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zecmap",
+    "name": "ZecMap",
+    "url": "https://zecmap.com/",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "merchants",
+      "map",
+      "directory"
+    ],
+    "description": "Community-maintained map of merchants and ATMs that accept Zcash.",
+    "maintainer": "ZecHub community",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Linked from the ZecHub home page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "paywithz",
+    "name": "Pay With Zcash",
+    "url": "https://paywithz.cash/",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "merchants",
+      "directory"
+    ],
+    "description": "Directory of places where you can pay with ZEC.",
+    "maintainer": "Community",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Linked from ZecHub home and awesome-zecfi",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/",
+      "https://github.com/milimithrandir/awesome-zecfi"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zip321",
+    "name": "ZIP 321 Payment Request URIs",
+    "url": "https://zips.z.cash/zip-0321",
+    "repo": null,
+    "category": "payments",
+    "tags": [
+      "spec",
+      "uri",
+      "qr"
+    ],
+    "description": "Specification for zcash: payment request URIs used in QR codes and payment links.",
+    "maintainer": "Zcash ZIP editors",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Active ZIP",
+    "platforms": [
+      "spec"
+    ],
+    "sources": [
+      "https://zips.z.cash/zip-0321",
+      "https://zechub.wiki/using-zcash/payment-request-uris"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "near-intents",
+    "name": "NEAR Intents",
+    "url": "https://near-intents.org/",
+    "repo": null,
+    "category": "swaps-bridges",
+    "tags": [
+      "cross-chain",
+      "swaps",
+      "intents"
+    ],
+    "description": "Intent-based cross-chain swap network with native ZEC routes, used by Zodl, Vizor and other wallets.",
+    "maintainer": "NEAR",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub DEX page and awesome-zecfi",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/dex",
+      "https://github.com/milimithrandir/awesome-zecfi"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "maya",
+    "name": "Maya Protocol",
+    "url": "https://www.mayaprotocol.com/",
+    "repo": null,
+    "category": "swaps-bridges",
+    "tags": [
+      "cross-chain",
+      "dex",
+      "native-assets"
+    ],
+    "description": "Decentralized cross-chain exchange with a native ZEC pool.",
+    "maintainer": "Maya Protocol",
+    "license": null,
+    "status": "active",
+    "status_evidence": "awesome-zecfi lists a MAYAChain ZEC pool; ZecHub has a Maya guide",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://github.com/milimithrandir/awesome-zecfi",
+      "https://zechub.wiki/guides/maya-protocol"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "thorchain",
+    "name": "THORChain",
+    "url": "https://swap.thorchain.org/",
+    "repo": null,
+    "category": "swaps-bridges",
+    "tags": [
+      "cross-chain",
+      "dex",
+      "native-assets"
+    ],
+    "description": "Decentralized cross-chain exchange that swaps native ZEC, BTC and ETH without wrapped tokens.",
+    "maintainer": "THORChain",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub DEX page lists ZEC; awesome-zecfi lists a THORChain ZEC pool",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/dex",
+      "https://github.com/milimithrandir/awesome-zecfi"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "swapkit",
+    "name": "SwapKit",
+    "url": "https://swapkit.dev/",
+    "repo": null,
+    "category": "swaps-bridges",
+    "tags": [
+      "sdk",
+      "cross-chain",
+      "aggregator"
+    ],
+    "description": "Swap SDK and API that offers ZEC as source and destination, powered by Maya Protocol and NEAR Intents.",
+    "maintainer": "SwapKit",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem page",
+    "platforms": [
+      "web",
+      "sdk"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/swapkit/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "thorswap",
+    "name": "THORSwap",
+    "url": "https://app.thorswap.finance/",
+    "repo": null,
+    "category": "swaps-bridges",
+    "tags": [
+      "cross-chain",
+      "dex",
+      "aggregator"
+    ],
+    "description": "Multi-chain DEX aggregator powered by SwapKit with ZEC swaps.",
+    "maintainer": "THORSwap",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem and ZecHub DEX pages",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/dex"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "leodex",
+    "name": "LeoDex",
+    "url": "https://leodex.io/",
+    "repo": "https://github.com/steemleo/leodex-shielded",
+    "category": "swaps-bridges",
+    "tags": [
+      "cross-chain",
+      "swaps",
+      "shielded",
+      "no-kyc"
+    ],
+    "description": "Non-custodial swap interface for ZEC routed across THORChain, Maya, Chainflip, NEAR Intents and others, with shielded receive.",
+    "maintainer": "LeoDex",
+    "license": "Apache-2.0",
+    "status": "active",
+    "status_evidence": "ZecHub: NU7 compatible",
+    "platforms": [
+      "web",
+      "desktop"
+    ],
+    "sources": [
+      "https://zechub.wiki/dex",
+      "https://z.cash/ecosystem/leodex/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "router-sdk",
+    "name": "Zcash Router SDK",
+    "url": "https://github.com/nufi-official/zcash-router-sdk",
+    "repo": "https://github.com/nufi-official/zcash-router-sdk",
+    "category": "swaps-bridges",
+    "tags": [
+      "sdk",
+      "typescript",
+      "swaps"
+    ],
+    "description": "Modular TypeScript SDK for routing swaps to and from Zcash, with quotes and transaction state.",
+    "maintainer": "NuFi",
+    "license": null,
+    "status": "maintenance",
+    "status_evidence": "Last push 2026-02-20",
+    "platforms": [
+      "web",
+      "node"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "nativeswap",
+    "name": "Nativeswap",
+    "url": "https://nativeswap.io/",
+    "repo": null,
+    "category": "swaps-bridges",
+    "tags": [
+      "cross-chain",
+      "maya"
+    ],
+    "description": "Cross-chain trading interface on Maya Protocol with native ZEC.",
+    "maintainer": "Nativeswap",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub DEX page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/dex"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcashtocash",
+    "name": "ZcashToCash",
+    "url": "https://zcashto.cash/",
+    "repo": null,
+    "category": "swaps-bridges",
+    "tags": [
+      "off-ramp",
+      "fiat",
+      "p2p"
+    ],
+    "description": "Non-custodial ZEC-to-fiat cash-out to payment apps such as Venmo and Revolut through Peer.",
+    "maintainer": "ZcashToCash",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub DEX page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/dex",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "dcrdex",
+    "name": "Bison Wallet (DCRDEX)",
+    "url": "https://dex.decred.org/",
+    "repo": null,
+    "category": "swaps-bridges",
+    "tags": [
+      "p2p",
+      "atomic-swaps",
+      "no-kyc"
+    ],
+    "description": "Decred's peer-to-peer exchange and wallet that supports Zcash trading.",
+    "maintainer": "Decred",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub DEX page",
+    "platforms": [
+      "desktop"
+    ],
+    "sources": [
+      "https://zechub.wiki/dex",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zenzec",
+    "name": "zenZEC (Zenrock)",
+    "url": "https://www.zenrocklabs.io/",
+    "repo": null,
+    "category": "swaps-bridges",
+    "tags": [
+      "wrapped",
+      "solana"
+    ],
+    "description": "Wrapped ZEC asset from Zenrock used on Solana DeFi venues.",
+    "maintainer": "Zenrock Labs",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed in awesome-zecfi",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://github.com/milimithrandir/awesome-zecfi"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "luxor",
+    "name": "Luxor",
+    "url": "https://luxor.tech/",
+    "repo": null,
+    "category": "mining",
+    "tags": [
+      "pool",
+      "pps",
+      "shielded-payouts"
+    ],
+    "description": "Mining pool for Zcash with Pay Per Share and shielded payouts.",
+    "maintainer": "Luxor",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub pools page: private payouts yes, 3% PPS",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/zcash-mining-pools"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "2miners",
+    "name": "2Miners",
+    "url": "https://zec.2miners.com/",
+    "repo": null,
+    "category": "mining",
+    "tags": [
+      "pool",
+      "pplns"
+    ],
+    "description": "Zcash mining pool with PPLNS payouts.",
+    "maintainer": "2Miners",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub pools page: 1% PPLNS",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/zcash-mining-pools"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "nanopool",
+    "name": "Nanopool",
+    "url": "https://zec.nanopool.org/",
+    "repo": null,
+    "category": "mining",
+    "tags": [
+      "pool",
+      "pplns"
+    ],
+    "description": "Zcash mining pool with PPLNS payouts.",
+    "maintainer": "Nanopool",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub pools page: 1% PPLNS",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/zcash-mining-pools"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "viabtc",
+    "name": "ViaBTC",
+    "url": "https://www.viabtc.com/en/",
+    "repo": null,
+    "category": "mining",
+    "tags": [
+      "pool",
+      "pps-plus"
+    ],
+    "description": "Multi-coin mining pool with Zcash PPS+ payouts.",
+    "maintainer": "ViaBTC",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub pools page: 4% PPS+",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/zcash-mining-pools"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "antpool",
+    "name": "Antpool",
+    "url": "https://v3.antpool.com/home",
+    "repo": null,
+    "category": "mining",
+    "tags": [
+      "pool",
+      "pps"
+    ],
+    "description": "Multi-coin mining pool with Zcash PPS payouts.",
+    "maintainer": "Bitmain",
+    "license": null,
+    "status": "active",
+    "status_evidence": "ZecHub pools page: 3% PPS",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/zcash-mining-pools"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "foundry-zec",
+    "name": "Foundry Zcash Pool",
+    "url": "https://foundrydigital.com/foundry-zcash-pool/",
+    "repo": null,
+    "category": "mining",
+    "tags": [
+      "pool",
+      "institutional"
+    ],
+    "description": "Zcash mining pool from Foundry Digital.",
+    "maintainer": "Foundry Digital",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub pools page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/zcash-mining-pools"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "mining-guide",
+    "name": "Zcash Mining Guide",
+    "url": "https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html",
+    "repo": null,
+    "category": "mining",
+    "tags": [
+      "docs",
+      "guide"
+    ],
+    "description": "Official documentation for mining Zcash.",
+    "maintainer": "Zcash documentation",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Linked from ZecHub full nodes page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-tech/full-nodes"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zechub-dashboard",
+    "name": "ZecHub Dashboard",
+    "url": "https://zechub.wiki/dashboard",
+    "repo": null,
+    "category": "data-analytics",
+    "tags": [
+      "dashboard",
+      "network-stats",
+      "shielded-supply"
+    ],
+    "description": "ZecHub dashboard with network statistics, shielded supply and mining charts.",
+    "maintainer": "ZecHub",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Linked from ZecHub navigation",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zecstats",
+    "name": "Zecstats",
+    "url": "https://zecstats.com/",
+    "repo": null,
+    "category": "data-analytics",
+    "tags": [
+      "dashboard",
+      "privacy-analytics"
+    ],
+    "description": "Zcash analytics dashboard with network statistics and shielding metrics.",
+    "maintainer": "Zecstats",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub explorers page as analytics",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/using-zcash/blockchain-explorers",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "openzcash",
+    "name": "OpenZcash",
+    "url": "https://openzcash.org/",
+    "repo": "https://github.com/Michae2xl/openzcash",
+    "category": "data-analytics",
+    "tags": [
+      "dev-fund",
+      "grants",
+      "transparency"
+    ],
+    "description": "Read-only transparency site for the Zcash Dev Fund: ZCG and FPF grant accounting, the Lockbox and governance.",
+    "maintainer": "Michae2xl",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026; listed on z.cash ecosystem",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/openzcash/",
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "ironwood-tracker",
+    "name": "Ironwood Migration Tracker",
+    "url": "https://ironwood.zodl.com/",
+    "repo": null,
+    "category": "data-analytics",
+    "tags": [
+      "ironwood",
+      "migration",
+      "dashboard"
+    ],
+    "description": "ZODL tracker for migration of funds into the Ironwood shielded pool.",
+    "maintainer": "ZODL",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed in awesome-zecfi",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://github.com/milimithrandir/awesome-zecfi"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-space",
+    "name": "Zcash.Space",
+    "url": "https://zcash.space/",
+    "repo": null,
+    "category": "data-analytics",
+    "tags": [
+      "unified-addresses",
+      "parser"
+    ],
+    "description": "Browser-based parser for inspecting Zcash Unified Addresses.",
+    "maintainer": "Community",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed in ZecHub community projects",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "bitquery",
+    "name": "Bitquery",
+    "url": "https://bitquery.io/",
+    "repo": null,
+    "category": "data-analytics",
+    "tags": [
+      "api",
+      "graphql",
+      "indexed-data"
+    ],
+    "description": "Blockchain data APIs that index Zcash among other chains.",
+    "maintainer": "Bitquery",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem page",
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/bitquery/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "nownodes",
+    "name": "NOWNodes",
+    "url": "https://nownodes.io/",
+    "repo": null,
+    "category": "data-analytics",
+    "tags": [
+      "rpc",
+      "node-provider",
+      "api"
+    ],
+    "description": "Hosted node and RPC provider with Zcash endpoints.",
+    "maintainer": "NOWNodes",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem page",
+    "platforms": [
+      "api"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/nownodes/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "coinmetrics",
+    "name": "Coin Metrics ZEC Data",
+    "url": "https://docs.coinmetrics.io/info/assets/zec",
+    "repo": null,
+    "category": "data-analytics",
+    "tags": [
+      "metrics",
+      "api"
+    ],
+    "description": "Coin Metrics asset documentation and network data for ZEC.",
+    "maintainer": "Coin Metrics",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Linked from ZecHub full nodes page",
+    "platforms": [
+      "api"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-tech/full-nodes"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-skills",
+    "name": "zcash-skills",
+    "url": "https://github.com/zcashlabs/zcash-skills",
+    "repo": "https://github.com/zcashlabs/zcash-skills",
+    "category": "ai-agents",
+    "tags": [
+      "skills",
+      "coding-agents",
+      "docs"
+    ],
+    "description": "Agent skills (SKILL.md files) that give coding agents checked, sourced Zcash knowledge.",
+    "maintainer": "Zcash Labs",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "any"
+    ],
+    "sources": [
+      "https://github.com/zcashlabs/zcash-skills"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zpay",
+    "name": "ZPay",
+    "url": "https://github.com/gustavovalverde/zpay",
+    "repo": "https://github.com/gustavovalverde/zpay",
+    "category": "ai-agents",
+    "tags": [
+      "x402",
+      "mpp",
+      "payments",
+      "agents"
+    ],
+    "description": "Zcash payments facilitator for agents and the services they pay, with x402 v2 and MPP adapters.",
+    "maintainer": "Gustavo Valverde",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026; listed on ZecHub developer resources",
+    "platforms": [
+      "node"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zimppy",
+    "name": "Zimppy",
+    "url": "https://zimppy.xyz/",
+    "repo": null,
+    "category": "ai-agents",
+    "tags": [
+      "mpp",
+      "machine-payments",
+      "shielded"
+    ],
+    "description": "Machine Payment Protocol for Zcash aimed at AI agents and machine-to-machine payments with shielded Orchard funds.",
+    "maintainer": "Zimppy",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed in ZecHub community projects",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-ika",
+    "name": "zcash-ika",
+    "url": "https://github.com/Frontier-Compute/zcash-ika",
+    "repo": "https://github.com/Frontier-Compute/zcash-ika",
+    "category": "ai-agents",
+    "tags": [
+      "mpc",
+      "custody",
+      "agents"
+    ],
+    "description": "Split-key 2PC-MPC custody for Zcash and multi-chain agents with on-chain spend policy.",
+    "maintainer": "Frontier Compute",
+    "license": null,
+    "status": "maintenance",
+    "status_evidence": "Last push Apr 2026",
+    "platforms": [
+      "node"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "sochain-mcp",
+    "name": "SoChain MCP",
+    "url": "https://github.com/BlockIo/sochain-mcp",
+    "repo": "https://github.com/BlockIo/sochain-mcp",
+    "category": "ai-agents",
+    "tags": [
+      "mcp",
+      "chain-data"
+    ],
+    "description": "Hosted MCP server that gives AI agents Zcash, Bitcoin, Litecoin and Dogecoin chain data.",
+    "maintainer": "Block.io",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "hosted"
+    ],
+    "sources": [
+      "https://github.com/BlockIo/sochain-mcp",
+      "https://zechub.wiki/using-zcash/blockchain-explorers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zephyr-sdk",
+    "name": "Zephyr SDK",
+    "url": "https://github.com/Anoi-xyz/zephyr-sdk",
+    "repo": "https://github.com/Anoi-xyz/zephyr-sdk",
+    "category": "ai-agents",
+    "tags": [
+      "npm",
+      "cross-chain",
+      "agents"
+    ],
+    "description": "npm SDK for taking cross-chain payments into ZEC with a chat helper for AI agent workflows.",
+    "maintainer": "Anoi (Zephyr)",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "v0.1.0 published to npm, announced on X Oct 2026",
+    "platforms": [
+      "node"
+    ],
+    "sources": [
+      "https://x.com/zephyr_onchain",
+      "https://github.com/Anoi-xyz/zephyr-sdk"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zshield-mcp",
+    "name": "zshield-mcp",
+    "url": "https://github.com/Steeve-Crypto/zshield-mcp",
+    "repo": "https://github.com/Steeve-Crypto/zshield-mcp",
+    "category": "ai-agents",
+    "tags": [
+      "mcp",
+      "payments",
+      "spending-cap"
+    ],
+    "description": "MCP server for shielded Zcash payments by AI agents with a spending cap and recipient allowlist.",
+    "maintainer": "Steeve-Crypto",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026; community project",
+    "platforms": [
+      "node"
+    ],
+    "sources": [
+      "https://github.com/Steeve-Crypto/zshield-mcp"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zips",
+    "name": "ZIPs",
+    "url": "https://zips.z.cash/",
+    "repo": "https://github.com/zcash/zips",
+    "category": "education-docs",
+    "tags": [
+      "spec",
+      "zips",
+      "governance"
+    ],
+    "description": "Zcash Improvement Proposals, the specifications for protocol and ecosystem changes.",
+    "maintainer": "Zcash ZIP editors",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://github.com/zcash/zips"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "protocol-spec",
+    "name": "Zcash Protocol Specification",
+    "url": "https://zips.z.cash/protocol/protocol.pdf",
+    "repo": "https://github.com/zcash/zips",
+    "category": "education-docs",
+    "tags": [
+      "spec",
+      "cryptography"
+    ],
+    "description": "The formal Zcash protocol specification.",
+    "maintainer": "Zcash ZIP editors",
+    "license": "MIT",
+    "status": "active",
+    "status_evidence": "Published from the zips repo",
+    "platforms": [
+      "pdf"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-docs",
+    "name": "Zcash Documentation",
+    "url": "https://zcash.readthedocs.io/",
+    "repo": null,
+    "category": "education-docs",
+    "tags": [
+      "docs",
+      "guides"
+    ],
+    "description": "Official Zcash documentation covering nodes, lightwalletd, development guidelines and mining.",
+    "maintainer": "Zcash documentation",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Linked from ZecHub developer resources",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zechub",
+    "name": "ZecHub Wiki",
+    "url": "https://zechub.wiki/",
+    "repo": "https://github.com/ZecHub/zechub",
+    "category": "education-docs",
+    "tags": [
+      "wiki",
+      "community",
+      "guides"
+    ],
+    "description": "Open-source community wiki for learning, using and building with Zcash.",
+    "maintainer": "ZecHub DAO",
+    "license": "CC-BY-SA-4.0",
+    "status": "active",
+    "status_evidence": "Repo and site updated Nov 2026",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zechub-visualizer",
+    "name": "ZecHub Visualizer",
+    "url": "https://zechub.wiki/visualizer",
+    "repo": null,
+    "category": "education-docs",
+    "tags": [
+      "interactive",
+      "education"
+    ],
+    "description": "Interactive tools that explain Zcash privacy technology.",
+    "maintainer": "ZecHub",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Linked from ZecHub home page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "appliedzcash",
+    "name": "AppliedZcash",
+    "url": "https://appliedzcash.com/",
+    "repo": null,
+    "category": "education-docs",
+    "tags": [
+      "tutorials",
+      "patterns",
+      "demos"
+    ],
+    "description": "Patterns and live demos for building apps from shielded notes, memos and keys.",
+    "maintainer": "AppliedZcash",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on ZecHub developer resources",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "my-first-zcash",
+    "name": "My First Zcash",
+    "url": "https://github.com/massadoptionorg/My-First-Zcash",
+    "repo": "https://github.com/massadoptionorg/My-First-Zcash",
+    "category": "education-docs",
+    "tags": [
+      "workbook",
+      "beginners"
+    ],
+    "description": "Educational workbook created by the Zcash global community.",
+    "maintainer": "Mass Adoption",
+    "license": "CC0-1.0",
+    "status": "maintenance",
+    "status_evidence": "Last push 2024-05-10",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/zcash-community/community-projects"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcash-org",
+    "name": "z.cash",
+    "url": "https://z.cash/",
+    "repo": null,
+    "category": "education-docs",
+    "tags": [
+      "official",
+      "ecosystem",
+      "learn"
+    ],
+    "description": "Zcash community website with learning material and an ecosystem directory.",
+    "maintainer": "Zcash community (z.cash)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Site live Nov 2026",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "forum",
+    "name": "Zcash Community Forum",
+    "url": "https://forum.zcashcommunity.com/",
+    "repo": null,
+    "category": "education-docs",
+    "tags": [
+      "forum",
+      "community",
+      "grants"
+    ],
+    "description": "Main discussion forum for Zcash development, grants and governance.",
+    "maintainer": "Zcash community",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Site live Nov 2026",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "zcg",
+    "name": "Zcash Community Grants",
+    "url": "https://zcashcommunitygrants.org/",
+    "repo": null,
+    "category": "education-docs",
+    "tags": [
+      "grants",
+      "funding"
+    ],
+    "description": "Grant program that funds teams improving Zcash.",
+    "maintainer": "Zcash Community Grants",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/zcash-community-grants/"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "arborist-notes",
+    "name": "Arborist Call Notes",
+    "url": "https://github.com/ZcashCommunityGrants/arboretum-notes",
+    "repo": "https://github.com/ZcashCommunityGrants/arboretum-notes",
+    "category": "education-docs",
+    "tags": [
+      "protocol-meetings",
+      "notes"
+    ],
+    "description": "Notes from the bi-weekly Zcash Arborist protocol development calls.",
+    "maintainer": "Zcash Community Grants",
+    "license": "CC0-1.0",
+    "status": "active",
+    "status_evidence": "Listed on ZecHub developer resources",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://zechub.wiki/developers"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "tachyon",
+    "name": "Project Tachyon",
+    "url": "https://tachyon.z.cash/",
+    "repo": null,
+    "category": "privacy-research",
+    "tags": [
+      "scaling",
+      "oblivious-sync",
+      "research"
+    ],
+    "description": "Research and engineering project to scale Zcash shielded payments with oblivious synchronization.",
+    "maintainer": "Project Tachyon",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem page",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://z.cash/ecosystem/project-tachyon/",
+      "https://github.com/milimithrandir/awesome-zecfi"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "crosslink",
+    "name": "Crosslink",
+    "url": "https://shieldedlabs.net/crosslink/",
+    "repo": null,
+    "category": "privacy-research",
+    "tags": [
+      "finality",
+      "proof-of-stake",
+      "hybrid-consensus"
+    ],
+    "description": "Shielded Labs' hybrid proof-of-work and proof-of-stake finality design for Zcash.",
+    "maintainer": "Shielded Labs",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed in awesome-zecfi; ZecHub has a feature-net guide",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://github.com/milimithrandir/awesome-zecfi"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "pqzcash",
+    "name": "pqzcash",
+    "url": "https://github.com/zcash/pqzcash",
+    "repo": "https://github.com/zcash/pqzcash",
+    "category": "privacy-research",
+    "tags": [
+      "post-quantum",
+      "research"
+    ],
+    "description": "Post-quantum Zcash research repository.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "any"
+    ],
+    "sources": [
+      "https://github.com/zcash/pqzcash"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "ironwood-fv",
+    "name": "Ironwood Formal Verification",
+    "url": "https://github.com/zcash/ironwood",
+    "repo": "https://github.com/zcash/ironwood",
+    "category": "privacy-research",
+    "tags": [
+      "formal-verification",
+      "ironwood"
+    ],
+    "description": "Formal verification of the Zcash protocol and documentation for the Ironwood pool.",
+    "maintainer": "Zcash developers (zcash org)",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "any"
+    ],
+    "sources": [
+      "https://github.com/zcash/ironwood"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "tachyon-payments",
+    "name": "tachyon-payments",
+    "url": "https://github.com/zcashlabs/tachyon-payments",
+    "repo": "https://github.com/zcashlabs/tachyon-payments",
+    "category": "privacy-research",
+    "tags": [
+      "pir",
+      "tachyon",
+      "payments"
+    ],
+    "description": "Private information retrieval services for the Tachyon payment protocol on Zcash.",
+    "maintainer": "Zcash Labs",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Repo pushed Nov 2026",
+    "platforms": [
+      "any"
+    ],
+    "sources": [
+      "https://github.com/zcashlabs/tachyon-payments"
+    ],
+    "verified": true,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "qedit-zsa",
+    "name": "Zcash Shielded Assets (QEDIT)",
+    "url": "https://qed-it.com/",
+    "repo": "https://github.com/QED-it",
+    "category": "privacy-research",
+    "tags": [
+      "zsa",
+      "shielded-assets"
+    ],
+    "description": "QEDIT's work on Zcash Shielded Assets (OrchardZSA).",
+    "maintainer": "QEDIT",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Listed on z.cash ecosystem and awesome-zecfi",
+    "platforms": [
+      "any"
+    ],
+    "sources": [
+      "https://github.com/milimithrandir/awesome-zecfi"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  },
+  {
+    "id": "nym-zcash",
+    "name": "Nym x Zcash",
+    "url": "https://zcash.nym.com/",
+    "repo": null,
+    "category": "privacy-research",
+    "tags": [
+      "mixnet",
+      "network-privacy",
+      "vpn"
+    ],
+    "description": "Nym mixnet and NymVPN integration for Zcash users and wallets.",
+    "maintainer": "Nym",
+    "license": null,
+    "status": "active",
+    "status_evidence": "Several wallets route through Nym per ZecHub (Oct 2026)",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://x.com/nym",
+      "https://zechub.wiki/privacy-tools/nym-zcash-anonymity"
+    ],
+    "verified": false,
+    "notes": null,
+    "last_checked": "2026-11-26"
+  }
+]
