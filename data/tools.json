@@ -980,6 +980,35 @@
     "last_checked": "2026-11-26"
   },
   {
+    "id": "fluid",
+    "name": "Fluid",
+    "url": "https://fluidwallet.dpdns.org/",
+    "repo": "https://github.com/Townsvilledh/fluid-wallet",
+    "category": "wallets",
+    "tags": [
+      "web",
+      "multi-chain",
+      "swaps",
+      "self-custody",
+      "open-source"
+    ],
+    "description": "Open-source, non-custodial multi-chain web wallet with seed-phrase-only access, Zcash support and cross-chain swaps including Lightning.",
+    "maintainer": "Townsvilledh",
+    "license": "AGPL-3.0-or-later",
+    "status": "active",
+    "status_evidence": "Live site and public repo; Zcash swap routes quote-verified Dec 2026",
+    "platforms": [
+      "web"
+    ],
+    "sources": [
+      "https://fluidwallet.dpdns.org/",
+      "https://github.com/Townsvilledh/fluid-wallet"
+    ],
+    "verified": true,
+    "notes": "Legally-minimal-KYC: no verification at wallet creation; provider checks only where a buy route legally requires one.",
+    "last_checked": "2026-12-22"
+  },
+  {
     "id": "zebra",
     "name": "Zebra",
     "url": "https://zebra.zfnd.org/",
